@@ -1,0 +1,28 @@
+# Tested dependency pins for LingBot-VLA + LingBot-Touch (Python 3.11, PyTorch 2.5.1).
+# Note: third_party/lingbot_touch is loaded in-tree at runtime and MUST NOT be pip-installed
+# (its upstream pyproject.toml targets Python 3.12 / torch 2.11).
+torch==2.5.1
+torchvision==0.20.1
+torchaudio==2.5.1
+triton==3.1.0
+transformers==4.51.3
+tokenizers==0.21.4
+numpy==1.26.4
+numpydantic==1.8.1
+accelerate==1.11.0
+datasets==3.6.0
+torchdata==0.10.1
+diffusers==0.37.1
+huggingface-hub==0.36.2
+safetensors==0.8.0
+tensorboard==2.16.2
+draccus==0.10.0
+gymnasium==0.29.1
+pandas==2.3.3
+pyarrow==23.0.1
+einops==0.8.2
+h5py==3.16.0
+opencv-python-headless==4.11.0.86
+PyYAML==6.0.4
+qwen-vl-utils==0.0.14
+msgpack==1.2.4

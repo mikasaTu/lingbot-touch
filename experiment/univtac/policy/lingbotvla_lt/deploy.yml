@@ -1,0 +1,5 @@
+# LingBot-VLA + LingBot-Touch on UniVTAC: the checkpoint comes from the environment (LINGBOT_CHECKPOINT)
+policy_name: lingbotvla_lt
+seed: 0
+instruction_type: seen
+instuction_file: null

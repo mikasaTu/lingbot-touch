@@ -1,0 +1,5830 @@
+{
+ "chunk_size": 32,
+ "episodes_per_task": 100,
+ "tasks": {
+  "grasp_classify": {
+   "prompt": "Touch the cylinders to perceive their surface texture, classify each object, and place it at the goal region for its class.",
+   "camera_type": "head",
+   "train": [
+    {
+     "path": "grasp_classify/shard1of1/hdf5/0.hdf5",
+     "seed": 0,
+     "frames": 49,
+     "bytes": 36713214
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/1.hdf5",
+     "seed": 1,
+     "frames": 49,
+     "bytes": 37873828
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/2.hdf5",
+     "seed": 2,
+     "frames": 47,
+     "bytes": 35297222
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/3.hdf5",
+     "seed": 3,
+     "frames": 48,
+     "bytes": 36058072
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/4.hdf5",
+     "seed": 4,
+     "frames": 47,
+     "bytes": 35305212
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/5.hdf5",
+     "seed": 5,
+     "frames": 50,
+     "bytes": 37575400
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/6.hdf5",
+     "seed": 6,
+     "frames": 49,
+     "bytes": 37778474
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/7.hdf5",
+     "seed": 7,
+     "frames": 48,
+     "bytes": 36045496
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/8.hdf5",
+     "seed": 8,
+     "frames": 50,
+     "bytes": 37536100
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/9.hdf5",
+     "seed": 9,
+     "frames": 48,
+     "bytes": 36908680
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/10.hdf5",
+     "seed": 10,
+     "frames": 50,
+     "bytes": 37556050
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/11.hdf5",
+     "seed": 11,
+     "frames": 48,
+     "bytes": 36898552
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/12.hdf5",
+     "seed": 12,
+     "frames": 49,
+     "bytes": 36749229
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/13.hdf5",
+     "seed": 13,
+     "frames": 48,
+     "bytes": 36083368
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/14.hdf5",
+     "seed": 14,
+     "frames": 48,
+     "bytes": 36846376
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/15.hdf5",
+     "seed": 15,
+     "frames": 49,
+     "bytes": 36777306
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/16.hdf5",
+     "seed": 16,
+     "frames": 48,
+     "bytes": 35994088
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/17.hdf5",
+     "seed": 17,
+     "frames": 48,
+     "bytes": 36073672
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/18.hdf5",
+     "seed": 18,
+     "frames": 49,
+     "bytes": 36784607
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/19.hdf5",
+     "seed": 19,
+     "frames": 49,
+     "bytes": 36772063
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/20.hdf5",
+     "seed": 20,
+     "frames": 47,
+     "bytes": 35199133
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/21.hdf5",
+     "seed": 21,
+     "frames": 49,
+     "bytes": 37603005
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/22.hdf5",
+     "seed": 22,
+     "frames": 47,
+     "bytes": 35223432
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/23.hdf5",
+     "seed": 23,
+     "frames": 49,
+     "bytes": 37888871
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/24.hdf5",
+     "seed": 24,
+     "frames": 48,
+     "bytes": 36954472
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/25.hdf5",
+     "seed": 25,
+     "frames": 47,
+     "bytes": 35232033
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/26.hdf5",
+     "seed": 26,
+     "frames": 49,
+     "bytes": 36745505
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/27.hdf5",
+     "seed": 27,
+     "frames": 49,
+     "bytes": 37863636
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/28.hdf5",
+     "seed": 28,
+     "frames": 51,
+     "bytes": 38369698
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/29.hdf5",
+     "seed": 29,
+     "frames": 48,
+     "bytes": 36063448
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/30.hdf5",
+     "seed": 30,
+     "frames": 49,
+     "bytes": 37893673
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/31.hdf5",
+     "seed": 31,
+     "frames": 49,
+     "bytes": 36837723
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/32.hdf5",
+     "seed": 32,
+     "frames": 47,
+     "bytes": 35284814
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/33.hdf5",
+     "seed": 33,
+     "frames": 47,
+     "bytes": 35311792
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/34.hdf5",
+     "seed": 34,
+     "frames": 48,
+     "bytes": 37074520
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/35.hdf5",
+     "seed": 35,
+     "frames": 48,
+     "bytes": 36677176
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/36.hdf5",
+     "seed": 36,
+     "frames": 47,
+     "bytes": 35923591
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/37.hdf5",
+     "seed": 37,
+     "frames": 49,
+     "bytes": 37899406
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/38.hdf5",
+     "seed": 38,
+     "frames": 47,
+     "bytes": 36054251
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/39.hdf5",
+     "seed": 39,
+     "frames": 49,
+     "bytes": 36724582
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/40.hdf5",
+     "seed": 40,
+     "frames": 47,
+     "bytes": 35333835
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/41.hdf5",
+     "seed": 41,
+     "frames": 48,
+     "bytes": 35976088
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/42.hdf5",
+     "seed": 42,
+     "frames": 49,
+     "bytes": 37497802
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/43.hdf5",
+     "seed": 43,
+     "frames": 49,
+     "bytes": 36725317
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/44.hdf5",
+     "seed": 44,
+     "frames": 48,
+     "bytes": 36049768
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/45.hdf5",
+     "seed": 45,
+     "frames": 47,
+     "bytes": 35311980
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/46.hdf5",
+     "seed": 46,
+     "frames": 48,
+     "bytes": 35989528
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/47.hdf5",
+     "seed": 47,
+     "frames": 48,
+     "bytes": 36972808
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/48.hdf5",
+     "seed": 48,
+     "frames": 49,
+     "bytes": 37696203
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/49.hdf5",
+     "seed": 49,
+     "frames": 50,
+     "bytes": 38549800
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/50.hdf5",
+     "seed": 50,
+     "frames": 49,
+     "bytes": 36821014
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/51.hdf5",
+     "seed": 51,
+     "frames": 49,
+     "bytes": 37840998
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/52.hdf5",
+     "seed": 52,
+     "frames": 48,
+     "bytes": 36077032
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/53.hdf5",
+     "seed": 53,
+     "frames": 48,
+     "bytes": 36048856
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/54.hdf5",
+     "seed": 54,
+     "frames": 48,
+     "bytes": 37092904
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/55.hdf5",
+     "seed": 55,
+     "frames": 48,
+     "bytes": 35999896
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/56.hdf5",
+     "seed": 56,
+     "frames": 49,
+     "bytes": 37357711
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/57.hdf5",
+     "seed": 57,
+     "frames": 49,
+     "bytes": 37522351
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/58.hdf5",
+     "seed": 58,
+     "frames": 48,
+     "bytes": 35996920
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/59.hdf5",
+     "seed": 59,
+     "frames": 48,
+     "bytes": 36000472
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/60.hdf5",
+     "seed": 60,
+     "frames": 48,
+     "bytes": 37117048
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/61.hdf5",
+     "seed": 61,
+     "frames": 49,
+     "bytes": 37619175
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/62.hdf5",
+     "seed": 62,
+     "frames": 47,
+     "bytes": 36022667
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/63.hdf5",
+     "seed": 63,
+     "frames": 48,
+     "bytes": 37086856
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/64.hdf5",
+     "seed": 64,
+     "frames": 48,
+     "bytes": 35962840
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/65.hdf5",
+     "seed": 65,
+     "frames": 48,
+     "bytes": 36997912
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/66.hdf5",
+     "seed": 66,
+     "frames": 48,
+     "bytes": 35966680
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/67.hdf5",
+     "seed": 67,
+     "frames": 49,
+     "bytes": 36811557
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/68.hdf5",
+     "seed": 68,
+     "frames": 50,
+     "bytes": 38421500
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/69.hdf5",
+     "seed": 69,
+     "frames": 47,
+     "bytes": 35917998
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/70.hdf5",
+     "seed": 70,
+     "frames": 49,
+     "bytes": 36765350
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/71.hdf5",
+     "seed": 71,
+     "frames": 48,
+     "bytes": 36073144
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/72.hdf5",
+     "seed": 72,
+     "frames": 48,
+     "bytes": 35976520
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/73.hdf5",
+     "seed": 73,
+     "frames": 48,
+     "bytes": 36010648
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/74.hdf5",
+     "seed": 74,
+     "frames": 49,
+     "bytes": 37596145
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/75.hdf5",
+     "seed": 75,
+     "frames": 48,
+     "bytes": 36078280
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/76.hdf5",
+     "seed": 76,
+     "frames": 47,
+     "bytes": 35321709
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/77.hdf5",
+     "seed": 77,
+     "frames": 48,
+     "bytes": 37051528
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/78.hdf5",
+     "seed": 78,
+     "frames": 48,
+     "bytes": 36071464
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/79.hdf5",
+     "seed": 79,
+     "frames": 48,
+     "bytes": 36632968
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/80.hdf5",
+     "seed": 80,
+     "frames": 47,
+     "bytes": 35204350
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/81.hdf5",
+     "seed": 81,
+     "frames": 47,
+     "bytes": 35907188
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/82.hdf5",
+     "seed": 82,
+     "frames": 48,
+     "bytes": 35998840
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/83.hdf5",
+     "seed": 83,
+     "frames": 50,
+     "bytes": 37570650
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/84.hdf5",
+     "seed": 84,
+     "frames": 47,
+     "bytes": 35309489
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/85.hdf5",
+     "seed": 85,
+     "frames": 47,
+     "bytes": 35287164
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/86.hdf5",
+     "seed": 86,
+     "frames": 49,
+     "bytes": 36849385
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/87.hdf5",
+     "seed": 87,
+     "frames": 48,
+     "bytes": 35984584
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/88.hdf5",
+     "seed": 88,
+     "frames": 49,
+     "bytes": 36833705
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/89.hdf5",
+     "seed": 89,
+     "frames": 48,
+     "bytes": 36046408
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/90.hdf5",
+     "seed": 90,
+     "frames": 49,
+     "bytes": 36826845
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/91.hdf5",
+     "seed": 91,
+     "frames": 49,
+     "bytes": 36823072
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/92.hdf5",
+     "seed": 92,
+     "frames": 48,
+     "bytes": 36976216
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/93.hdf5",
+     "seed": 93,
+     "frames": 47,
+     "bytes": 35320816
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/94.hdf5",
+     "seed": 94,
+     "frames": 48,
+     "bytes": 36829384
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/95.hdf5",
+     "seed": 95,
+     "frames": 49,
+     "bytes": 37843399
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/96.hdf5",
+     "seed": 96,
+     "frames": 49,
+     "bytes": 36858891
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/97.hdf5",
+     "seed": 97,
+     "frames": 49,
+     "bytes": 37713941
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/98.hdf5",
+     "seed": 98,
+     "frames": 50,
+     "bytes": 38693450
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/99.hdf5",
+     "seed": 99,
+     "frames": 48,
+     "bytes": 36073336
+    }
+   ],
+   "heldout": [
+    {
+     "path": "grasp_classify/shard1of1/hdf5/100.hdf5",
+     "seed": 100,
+     "frames": 47,
+     "bytes": 35268740
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/101.hdf5",
+     "seed": 101,
+     "frames": 48,
+     "bytes": 36802264
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/102.hdf5",
+     "seed": 102,
+     "frames": 48,
+     "bytes": 36765736
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/103.hdf5",
+     "seed": 103,
+     "frames": 48,
+     "bytes": 35981416
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/104.hdf5",
+     "seed": 104,
+     "frames": 49,
+     "bytes": 36737469
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/105.hdf5",
+     "seed": 105,
+     "frames": 49,
+     "bytes": 37886078
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/106.hdf5",
+     "seed": 106,
+     "frames": 49,
+     "bytes": 36709931
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/107.hdf5",
+     "seed": 107,
+     "frames": 48,
+     "bytes": 36955048
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/108.hdf5",
+     "seed": 108,
+     "frames": 48,
+     "bytes": 37122808
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/109.hdf5",
+     "seed": 109,
+     "frames": 51,
+     "bytes": 38370718
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/110.hdf5",
+     "seed": 110,
+     "frames": 48,
+     "bytes": 36073096
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/111.hdf5",
+     "seed": 111,
+     "frames": 47,
+     "bytes": 36177767
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/112.hdf5",
+     "seed": 112,
+     "frames": 49,
+     "bytes": 37505789
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/113.hdf5",
+     "seed": 113,
+     "frames": 48,
+     "bytes": 37081672
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/114.hdf5",
+     "seed": 114,
+     "frames": 48,
+     "bytes": 36949144
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/115.hdf5",
+     "seed": 115,
+     "frames": 49,
+     "bytes": 36818760
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/116.hdf5",
+     "seed": 116,
+     "frames": 49,
+     "bytes": 37410435
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/117.hdf5",
+     "seed": 117,
+     "frames": 48,
+     "bytes": 36912184
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/118.hdf5",
+     "seed": 118,
+     "frames": 48,
+     "bytes": 37037224
+    },
+    {
+     "path": "grasp_classify/shard1of1/hdf5/119.hdf5",
+     "seed": 119,
+     "frames": 48,
+     "bytes": 36766744
+    }
+   ]
+  },
+  "insert_HDMI": {
+   "prompt": "Align the HDMI connector under rotational uncertainty and insert it into the fixed slot.",
+   "camera_type": "head",
+   "train": [
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/0.hdf5",
+     "seed": 0,
+     "frames": 118,
+     "bytes": 88060508
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/3.hdf5",
+     "seed": 3,
+     "frames": 118,
+     "bytes": 88163758
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/5.hdf5",
+     "seed": 5,
+     "frames": 118,
+     "bytes": 88186414
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/6.hdf5",
+     "seed": 6,
+     "frames": 118,
+     "bytes": 88192432
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/8.hdf5",
+     "seed": 8,
+     "frames": 118,
+     "bytes": 88182048
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/9.hdf5",
+     "seed": 9,
+     "frames": 118,
+     "bytes": 88309606
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/13.hdf5",
+     "seed": 13,
+     "frames": 118,
+     "bytes": 88223702
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/14.hdf5",
+     "seed": 14,
+     "frames": 118,
+     "bytes": 88170484
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/16.hdf5",
+     "seed": 16,
+     "frames": 118,
+     "bytes": 88385362
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/17.hdf5",
+     "seed": 17,
+     "frames": 118,
+     "bytes": 88327306
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/18.hdf5",
+     "seed": 18,
+     "frames": 118,
+     "bytes": 88189246
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/19.hdf5",
+     "seed": 19,
+     "frames": 118,
+     "bytes": 88225708
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/21.hdf5",
+     "seed": 21,
+     "frames": 118,
+     "bytes": 88223348
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/22.hdf5",
+     "seed": 22,
+     "frames": 118,
+     "bytes": 88267480
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/24.hdf5",
+     "seed": 24,
+     "frames": 118,
+     "bytes": 88295564
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/26.hdf5",
+     "seed": 26,
+     "frames": 118,
+     "bytes": 88184290
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/28.hdf5",
+     "seed": 28,
+     "frames": 118,
+     "bytes": 88262052
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/29.hdf5",
+     "seed": 29,
+     "frames": 118,
+     "bytes": 88323884
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/30.hdf5",
+     "seed": 30,
+     "frames": 118,
+     "bytes": 88293558
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/34.hdf5",
+     "seed": 34,
+     "frames": 118,
+     "bytes": 88262170
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/35.hdf5",
+     "seed": 35,
+     "frames": 118,
+     "bytes": 88322350
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/38.hdf5",
+     "seed": 38,
+     "frames": 118,
+     "bytes": 88291670
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/40.hdf5",
+     "seed": 40,
+     "frames": 118,
+     "bytes": 88212846
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/42.hdf5",
+     "seed": 42,
+     "frames": 118,
+     "bytes": 88335802
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/45.hdf5",
+     "seed": 45,
+     "frames": 118,
+     "bytes": 88144760
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/46.hdf5",
+     "seed": 46,
+     "frames": 118,
+     "bytes": 88238216
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/48.hdf5",
+     "seed": 48,
+     "frames": 118,
+     "bytes": 88072780
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/49.hdf5",
+     "seed": 49,
+     "frames": 118,
+     "bytes": 88261698
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/52.hdf5",
+     "seed": 52,
+     "frames": 118,
+     "bytes": 88277628
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/56.hdf5",
+     "seed": 56,
+     "frames": 118,
+     "bytes": 88277038
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/57.hdf5",
+     "seed": 57,
+     "frames": 118,
+     "bytes": 88238452
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/58.hdf5",
+     "seed": 58,
+     "frames": 118,
+     "bytes": 88274088
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/63.hdf5",
+     "seed": 63,
+     "frames": 118,
+     "bytes": 88275150
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/65.hdf5",
+     "seed": 65,
+     "frames": 118,
+     "bytes": 88280696
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/67.hdf5",
+     "seed": 67,
+     "frames": 118,
+     "bytes": 88177092
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/69.hdf5",
+     "seed": 69,
+     "frames": 118,
+     "bytes": 88188656
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/72.hdf5",
+     "seed": 72,
+     "frames": 118,
+     "bytes": 88235384
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/73.hdf5",
+     "seed": 73,
+     "frames": 118,
+     "bytes": 88185706
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/76.hdf5",
+     "seed": 76,
+     "frames": 118,
+     "bytes": 88153492
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/78.hdf5",
+     "seed": 78,
+     "frames": 118,
+     "bytes": 88304650
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/80.hdf5",
+     "seed": 80,
+     "frames": 118,
+     "bytes": 88262052
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/81.hdf5",
+     "seed": 81,
+     "frames": 118,
+     "bytes": 88300638
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/83.hdf5",
+     "seed": 83,
+     "frames": 118,
+     "bytes": 88353738
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/84.hdf5",
+     "seed": 84,
+     "frames": 118,
+     "bytes": 88197506
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/89.hdf5",
+     "seed": 89,
+     "frames": 118,
+     "bytes": 88265474
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/91.hdf5",
+     "seed": 91,
+     "frames": 118,
+     "bytes": 88229956
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/94.hdf5",
+     "seed": 94,
+     "frames": 118,
+     "bytes": 88155262
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/98.hdf5",
+     "seed": 98,
+     "frames": 118,
+     "bytes": 88241166
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/99.hdf5",
+     "seed": 99,
+     "frames": 118,
+     "bytes": 88147474
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/100.hdf5",
+     "seed": 100,
+     "frames": 118,
+     "bytes": 88177328
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/101.hdf5",
+     "seed": 101,
+     "frames": 118,
+     "bytes": 88287658
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/103.hdf5",
+     "seed": 103,
+     "frames": 118,
+     "bytes": 88182874
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/106.hdf5",
+     "seed": 106,
+     "frames": 118,
+     "bytes": 88220398
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/107.hdf5",
+     "seed": 107,
+     "frames": 118,
+     "bytes": 88328486
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/108.hdf5",
+     "seed": 108,
+     "frames": 118,
+     "bytes": 88193966
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/111.hdf5",
+     "seed": 111,
+     "frames": 118,
+     "bytes": 88282584
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/114.hdf5",
+     "seed": 114,
+     "frames": 118,
+     "bytes": 88198332
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/115.hdf5",
+     "seed": 115,
+     "frames": 118,
+     "bytes": 88055906
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/116.hdf5",
+     "seed": 116,
+     "frames": 118,
+     "bytes": 88168006
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/118.hdf5",
+     "seed": 118,
+     "frames": 118,
+     "bytes": 88181340
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/119.hdf5",
+     "seed": 119,
+     "frames": 118,
+     "bytes": 88083518
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/120.hdf5",
+     "seed": 120,
+     "frames": 118,
+     "bytes": 88139096
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/121.hdf5",
+     "seed": 121,
+     "frames": 118,
+     "bytes": 88157150
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/122.hdf5",
+     "seed": 122,
+     "frames": 118,
+     "bytes": 88189010
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/125.hdf5",
+     "seed": 125,
+     "frames": 118,
+     "bytes": 88226416
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/132.hdf5",
+     "seed": 132,
+     "frames": 118,
+     "bytes": 88034312
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/137.hdf5",
+     "seed": 137,
+     "frames": 118,
+     "bytes": 88130836
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/138.hdf5",
+     "seed": 138,
+     "frames": 118,
+     "bytes": 88109714
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/139.hdf5",
+     "seed": 139,
+     "frames": 118,
+     "bytes": 88161398
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/140.hdf5",
+     "seed": 140,
+     "frames": 118,
+     "bytes": 88160926
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/141.hdf5",
+     "seed": 141,
+     "frames": 118,
+     "bytes": 88136618
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/143.hdf5",
+     "seed": 143,
+     "frames": 118,
+     "bytes": 88162814
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/145.hdf5",
+     "seed": 145,
+     "frames": 118,
+     "bytes": 88232906
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/148.hdf5",
+     "seed": 148,
+     "frames": 118,
+     "bytes": 88252612
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/149.hdf5",
+     "seed": 149,
+     "frames": 118,
+     "bytes": 88279162
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/153.hdf5",
+     "seed": 153,
+     "frames": 118,
+     "bytes": 88118092
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/158.hdf5",
+     "seed": 158,
+     "frames": 118,
+     "bytes": 88180868
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/160.hdf5",
+     "seed": 160,
+     "frames": 118,
+     "bytes": 88148064
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/161.hdf5",
+     "seed": 161,
+     "frames": 118,
+     "bytes": 88145586
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/163.hdf5",
+     "seed": 163,
+     "frames": 118,
+     "bytes": 88214144
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/166.hdf5",
+     "seed": 166,
+     "frames": 118,
+     "bytes": 88189364
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/167.hdf5",
+     "seed": 167,
+     "frames": 118,
+     "bytes": 88139686
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/169.hdf5",
+     "seed": 169,
+     "frames": 118,
+     "bytes": 88156560
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/171.hdf5",
+     "seed": 171,
+     "frames": 118,
+     "bytes": 88128948
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/172.hdf5",
+     "seed": 172,
+     "frames": 118,
+     "bytes": 88233142
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/173.hdf5",
+     "seed": 173,
+     "frames": 118,
+     "bytes": 88127414
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/175.hdf5",
+     "seed": 175,
+     "frames": 118,
+     "bytes": 88213790
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/176.hdf5",
+     "seed": 176,
+     "frames": 118,
+     "bytes": 88202344
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/177.hdf5",
+     "seed": 177,
+     "frames": 118,
+     "bytes": 88264648
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/178.hdf5",
+     "seed": 178,
+     "frames": 118,
+     "bytes": 88213908
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/180.hdf5",
+     "seed": 180,
+     "frames": 118,
+     "bytes": 88175912
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/181.hdf5",
+     "seed": 181,
+     "frames": 118,
+     "bytes": 88186650
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/182.hdf5",
+     "seed": 182,
+     "frames": 118,
+     "bytes": 88096734
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/183.hdf5",
+     "seed": 183,
+     "frames": 118,
+     "bytes": 88267716
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/184.hdf5",
+     "seed": 184,
+     "frames": 118,
+     "bytes": 88196444
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/186.hdf5",
+     "seed": 186,
+     "frames": 118,
+     "bytes": 88151604
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/187.hdf5",
+     "seed": 187,
+     "frames": 118,
+     "bytes": 88278218
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/190.hdf5",
+     "seed": 190,
+     "frames": 118,
+     "bytes": 88153374
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/191.hdf5",
+     "seed": 191,
+     "frames": 118,
+     "bytes": 88161280
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/192.hdf5",
+     "seed": 192,
+     "frames": 118,
+     "bytes": 88243880
+    }
+   ],
+   "heldout": [
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/194.hdf5",
+     "seed": 194,
+     "frames": 118,
+     "bytes": 88222168
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/198.hdf5",
+     "seed": 198,
+     "frames": 118,
+     "bytes": 88171192
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/199.hdf5",
+     "seed": 199,
+     "frames": 118,
+     "bytes": 88169776
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/202.hdf5",
+     "seed": 202,
+     "frames": 118,
+     "bytes": 88135084
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/203.hdf5",
+     "seed": 203,
+     "frames": 118,
+     "bytes": 88073960
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/205.hdf5",
+     "seed": 205,
+     "frames": 118,
+     "bytes": 88305122
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/206.hdf5",
+     "seed": 206,
+     "frames": 118,
+     "bytes": 88359284
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/207.hdf5",
+     "seed": 207,
+     "frames": 118,
+     "bytes": 88181576
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/208.hdf5",
+     "seed": 208,
+     "frames": 118,
+     "bytes": 88265356
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/209.hdf5",
+     "seed": 209,
+     "frames": 118,
+     "bytes": 88251314
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/210.hdf5",
+     "seed": 210,
+     "frames": 118,
+     "bytes": 88242818
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/213.hdf5",
+     "seed": 213,
+     "frames": 118,
+     "bytes": 88251786
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/215.hdf5",
+     "seed": 215,
+     "frames": 118,
+     "bytes": 88280106
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/216.hdf5",
+     "seed": 216,
+     "frames": 118,
+     "bytes": 88158920
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/217.hdf5",
+     "seed": 217,
+     "frames": 118,
+     "bytes": 88118564
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/220.hdf5",
+     "seed": 220,
+     "frames": 118,
+     "bytes": 88183464
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/221.hdf5",
+     "seed": 221,
+     "frames": 118,
+     "bytes": 88284944
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/222.hdf5",
+     "seed": 222,
+     "frames": 118,
+     "bytes": 88105584
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/223.hdf5",
+     "seed": 223,
+     "frames": 118,
+     "bytes": 88290018
+    },
+    {
+     "path": "insert_HDMI/shard1of1/hdf5/224.hdf5",
+     "seed": 224,
+     "frames": 118,
+     "bytes": 88200692
+    }
+   ]
+  },
+  "insert_hole": {
+   "prompt": "Explore the inclined hole through contact to determine its orientation, then insert the test tube into the hole.",
+   "camera_type": "head",
+   "train": [
+    {
+     "path": "insert_hole/shard1of1/hdf5/0.hdf5",
+     "seed": 0,
+     "frames": 208,
+     "bytes": 154583224
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/1.hdf5",
+     "seed": 1,
+     "frames": 156,
+     "bytes": 115809736
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/2.hdf5",
+     "seed": 2,
+     "frames": 222,
+     "bytes": 165006868
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/3.hdf5",
+     "seed": 3,
+     "frames": 238,
+     "bytes": 176883930
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/4.hdf5",
+     "seed": 4,
+     "frames": 225,
+     "bytes": 167233300
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/5.hdf5",
+     "seed": 5,
+     "frames": 230,
+     "bytes": 170871920
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/6.hdf5",
+     "seed": 6,
+     "frames": 165,
+     "bytes": 122461990
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/7.hdf5",
+     "seed": 7,
+     "frames": 232,
+     "bytes": 172325360
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/8.hdf5",
+     "seed": 8,
+     "frames": 215,
+     "bytes": 159653580
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/9.hdf5",
+     "seed": 9,
+     "frames": 198,
+     "bytes": 147305248
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/10.hdf5",
+     "seed": 10,
+     "frames": 233,
+     "bytes": 173447389
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/11.hdf5",
+     "seed": 11,
+     "frames": 242,
+     "bytes": 179898336
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/12.hdf5",
+     "seed": 12,
+     "frames": 220,
+     "bytes": 163635100
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/13.hdf5",
+     "seed": 13,
+     "frames": 177,
+     "bytes": 131716243
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/14.hdf5",
+     "seed": 14,
+     "frames": 227,
+     "bytes": 168749397
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/15.hdf5",
+     "seed": 15,
+     "frames": 176,
+     "bytes": 130976584
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/16.hdf5",
+     "seed": 16,
+     "frames": 230,
+     "bytes": 171209560
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/17.hdf5",
+     "seed": 17,
+     "frames": 231,
+     "bytes": 171757984
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/18.hdf5",
+     "seed": 18,
+     "frames": 198,
+     "bytes": 147453352
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/19.hdf5",
+     "seed": 19,
+     "frames": 207,
+     "bytes": 154131991
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/20.hdf5",
+     "seed": 20,
+     "frames": 164,
+     "bytes": 121999688
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/21.hdf5",
+     "seed": 21,
+     "frames": 224,
+     "bytes": 166511848
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/22.hdf5",
+     "seed": 22,
+     "frames": 230,
+     "bytes": 171184260
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/23.hdf5",
+     "seed": 23,
+     "frames": 164,
+     "bytes": 121955900
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/24.hdf5",
+     "seed": 24,
+     "frames": 224,
+     "bytes": 166638632
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/25.hdf5",
+     "seed": 25,
+     "frames": 231,
+     "bytes": 171951562
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/26.hdf5",
+     "seed": 26,
+     "frames": 227,
+     "bytes": 168989563
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/27.hdf5",
+     "seed": 27,
+     "frames": 228,
+     "bytes": 169513912
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/28.hdf5",
+     "seed": 28,
+     "frames": 169,
+     "bytes": 125713578
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/29.hdf5",
+     "seed": 29,
+     "frames": 241,
+     "bytes": 179333127
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/30.hdf5",
+     "seed": 30,
+     "frames": 244,
+     "bytes": 181445220
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/31.hdf5",
+     "seed": 31,
+     "frames": 224,
+     "bytes": 166601896
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/32.hdf5",
+     "seed": 32,
+     "frames": 201,
+     "bytes": 149454466
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/33.hdf5",
+     "seed": 33,
+     "frames": 203,
+     "bytes": 151307407
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/34.hdf5",
+     "seed": 34,
+     "frames": 201,
+     "bytes": 149525821
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/35.hdf5",
+     "seed": 35,
+     "frames": 222,
+     "bytes": 165029068
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/36.hdf5",
+     "seed": 36,
+     "frames": 218,
+     "bytes": 162242936
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/37.hdf5",
+     "seed": 37,
+     "frames": 204,
+     "bytes": 151583680
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/38.hdf5",
+     "seed": 38,
+     "frames": 232,
+     "bytes": 172441128
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/39.hdf5",
+     "seed": 39,
+     "frames": 172,
+     "bytes": 128008504
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/40.hdf5",
+     "seed": 40,
+     "frames": 164,
+     "bytes": 121939992
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/41.hdf5",
+     "seed": 41,
+     "frames": 206,
+     "bytes": 153235450
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/42.hdf5",
+     "seed": 42,
+     "frames": 233,
+     "bytes": 173258193
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/43.hdf5",
+     "seed": 43,
+     "frames": 178,
+     "bytes": 132506226
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/44.hdf5",
+     "seed": 44,
+     "frames": 168,
+     "bytes": 124876576
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/45.hdf5",
+     "seed": 45,
+     "frames": 225,
+     "bytes": 167335675
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/46.hdf5",
+     "seed": 46,
+     "frames": 238,
+     "bytes": 177169292
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/47.hdf5",
+     "seed": 47,
+     "frames": 164,
+     "bytes": 121889808
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/48.hdf5",
+     "seed": 48,
+     "frames": 218,
+     "bytes": 162002918
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/49.hdf5",
+     "seed": 49,
+     "frames": 165,
+     "bytes": 122678965
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/50.hdf5",
+     "seed": 50,
+     "frames": 214,
+     "bytes": 159000112
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/51.hdf5",
+     "seed": 51,
+     "frames": 247,
+     "bytes": 183414806
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/52.hdf5",
+     "seed": 52,
+     "frames": 223,
+     "bytes": 165668667
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/53.hdf5",
+     "seed": 53,
+     "frames": 192,
+     "bytes": 142533832
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/54.hdf5",
+     "seed": 54,
+     "frames": 157,
+     "bytes": 116619973
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/55.hdf5",
+     "seed": 55,
+     "frames": 186,
+     "bytes": 138221194
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/56.hdf5",
+     "seed": 56,
+     "frames": 164,
+     "bytes": 121732860
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/57.hdf5",
+     "seed": 57,
+     "frames": 205,
+     "bytes": 152134770
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/58.hdf5",
+     "seed": 58,
+     "frames": 242,
+     "bytes": 179822832
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/59.hdf5",
+     "seed": 59,
+     "frames": 233,
+     "bytes": 173179905
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/60.hdf5",
+     "seed": 60,
+     "frames": 164,
+     "bytes": 121998868
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/61.hdf5",
+     "seed": 61,
+     "frames": 238,
+     "bytes": 176971752
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/62.hdf5",
+     "seed": 62,
+     "frames": 226,
+     "bytes": 168074790
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/63.hdf5",
+     "seed": 63,
+     "frames": 164,
+     "bytes": 121865536
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/64.hdf5",
+     "seed": 64,
+     "frames": 184,
+     "bytes": 136889880
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/65.hdf5",
+     "seed": 65,
+     "frames": 172,
+     "bytes": 127820508
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/66.hdf5",
+     "seed": 66,
+     "frames": 171,
+     "bytes": 127151854
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/67.hdf5",
+     "seed": 67,
+     "frames": 171,
+     "bytes": 127165534
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/68.hdf5",
+     "seed": 68,
+     "frames": 239,
+     "bytes": 177616310
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/69.hdf5",
+     "seed": 69,
+     "frames": 234,
+     "bytes": 173983696
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/70.hdf5",
+     "seed": 70,
+     "frames": 167,
+     "bytes": 124228225
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/71.hdf5",
+     "seed": 71,
+     "frames": 217,
+     "bytes": 161406125
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/72.hdf5",
+     "seed": 72,
+     "frames": 233,
+     "bytes": 173427584
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/73.hdf5",
+     "seed": 73,
+     "frames": 163,
+     "bytes": 121209115
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/74.hdf5",
+     "seed": 74,
+     "frames": 235,
+     "bytes": 174743355
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/75.hdf5",
+     "seed": 75,
+     "frames": 185,
+     "bytes": 137677225
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/76.hdf5",
+     "seed": 76,
+     "frames": 229,
+     "bytes": 170422883
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/77.hdf5",
+     "seed": 77,
+     "frames": 213,
+     "bytes": 158414398
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/78.hdf5",
+     "seed": 78,
+     "frames": 168,
+     "bytes": 124876072
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/79.hdf5",
+     "seed": 79,
+     "frames": 239,
+     "bytes": 177786478
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/80.hdf5",
+     "seed": 80,
+     "frames": 241,
+     "bytes": 179556052
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/81.hdf5",
+     "seed": 81,
+     "frames": 238,
+     "bytes": 177012688
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/82.hdf5",
+     "seed": 82,
+     "frames": 168,
+     "bytes": 125040712
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/83.hdf5",
+     "seed": 83,
+     "frames": 169,
+     "bytes": 125705297
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/84.hdf5",
+     "seed": 84,
+     "frames": 182,
+     "bytes": 135510430
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/85.hdf5",
+     "seed": 85,
+     "frames": 213,
+     "bytes": 158378401
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/86.hdf5",
+     "seed": 86,
+     "frames": 212,
+     "bytes": 157466808
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/87.hdf5",
+     "seed": 87,
+     "frames": 158,
+     "bytes": 117525876
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/88.hdf5",
+     "seed": 88,
+     "frames": 164,
+     "bytes": 122071684
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/89.hdf5",
+     "seed": 89,
+     "frames": 168,
+     "bytes": 124926976
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/90.hdf5",
+     "seed": 90,
+     "frames": 240,
+     "bytes": 178648360
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/91.hdf5",
+     "seed": 91,
+     "frames": 229,
+     "bytes": 170468454
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/92.hdf5",
+     "seed": 92,
+     "frames": 227,
+     "bytes": 168827258
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/93.hdf5",
+     "seed": 93,
+     "frames": 235,
+     "bytes": 174911380
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/94.hdf5",
+     "seed": 94,
+     "frames": 216,
+     "bytes": 160632376
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/95.hdf5",
+     "seed": 95,
+     "frames": 229,
+     "bytes": 170326703
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/96.hdf5",
+     "seed": 96,
+     "frames": 208,
+     "bytes": 154703240
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/97.hdf5",
+     "seed": 97,
+     "frames": 229,
+     "bytes": 170172815
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/98.hdf5",
+     "seed": 98,
+     "frames": 231,
+     "bytes": 171704854
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/99.hdf5",
+     "seed": 99,
+     "frames": 171,
+     "bytes": 127277368
+    }
+   ],
+   "heldout": [
+    {
+     "path": "insert_hole/shard1of1/hdf5/100.hdf5",
+     "seed": 100,
+     "frames": 231,
+     "bytes": 171865399
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/101.hdf5",
+     "seed": 101,
+     "frames": 202,
+     "bytes": 150215910
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/102.hdf5",
+     "seed": 102,
+     "frames": 156,
+     "bytes": 115996936
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/103.hdf5",
+     "seed": 103,
+     "frames": 187,
+     "bytes": 139166183
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/104.hdf5",
+     "seed": 104,
+     "frames": 168,
+     "bytes": 124938904
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/105.hdf5",
+     "seed": 105,
+     "frames": 213,
+     "bytes": 158477659
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/106.hdf5",
+     "seed": 106,
+     "frames": 220,
+     "bytes": 163664140
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/107.hdf5",
+     "seed": 107,
+     "frames": 232,
+     "bytes": 172548544
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/108.hdf5",
+     "seed": 108,
+     "frames": 230,
+     "bytes": 171084670
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/109.hdf5",
+     "seed": 109,
+     "frames": 156,
+     "bytes": 115982116
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/110.hdf5",
+     "seed": 110,
+     "frames": 170,
+     "bytes": 126424530
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/111.hdf5",
+     "seed": 111,
+     "frames": 231,
+     "bytes": 171869557
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/112.hdf5",
+     "seed": 112,
+     "frames": 164,
+     "bytes": 121870292
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/113.hdf5",
+     "seed": 113,
+     "frames": 225,
+     "bytes": 167348725
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/114.hdf5",
+     "seed": 114,
+     "frames": 231,
+     "bytes": 171795868
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/115.hdf5",
+     "seed": 115,
+     "frames": 199,
+     "bytes": 147954400
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/116.hdf5",
+     "seed": 116,
+     "frames": 172,
+     "bytes": 127875204
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/117.hdf5",
+     "seed": 117,
+     "frames": 214,
+     "bytes": 159098766
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/118.hdf5",
+     "seed": 118,
+     "frames": 230,
+     "bytes": 171024640
+    },
+    {
+     "path": "insert_hole/shard1of1/hdf5/119.hdf5",
+     "seed": 119,
+     "frames": 229,
+     "bytes": 170274262
+    }
+   ]
+  },
+  "insert_tube": {
+   "prompt": "Insert the 2.0 cm diameter test tube into the 2.05 cm narrow hole on the inclined surface from the near-center starting position.",
+   "camera_type": "all",
+   "train": [
+    {
+     "path": "insert_tube/shard1of1/hdf5/0.hdf5",
+     "seed": 0,
+     "frames": 189,
+     "bytes": 140408323
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/1.hdf5",
+     "seed": 1,
+     "frames": 232,
+     "bytes": 172209592
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/2.hdf5",
+     "seed": 2,
+     "frames": 237,
+     "bytes": 175919674
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/3.hdf5",
+     "seed": 3,
+     "frames": 227,
+     "bytes": 168540103
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/4.hdf5",
+     "seed": 4,
+     "frames": 280,
+     "bytes": 208008800
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/5.hdf5",
+     "seed": 5,
+     "frames": 219,
+     "bytes": 162700198
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/6.hdf5",
+     "seed": 6,
+     "frames": 190,
+     "bytes": 141110280
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/7.hdf5",
+     "seed": 7,
+     "frames": 238,
+     "bytes": 176780162
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/8.hdf5",
+     "seed": 8,
+     "frames": 226,
+     "bytes": 167950038
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/9.hdf5",
+     "seed": 9,
+     "frames": 262,
+     "bytes": 194563542
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/10.hdf5",
+     "seed": 10,
+     "frames": 183,
+     "bytes": 136050850
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/11.hdf5",
+     "seed": 11,
+     "frames": 246,
+     "bytes": 183168982
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/12.hdf5",
+     "seed": 12,
+     "frames": 190,
+     "bytes": 141724360
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/13.hdf5",
+     "seed": 13,
+     "frames": 197,
+     "bytes": 146554871
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/14.hdf5",
+     "seed": 14,
+     "frames": 214,
+     "bytes": 159102832
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/15.hdf5",
+     "seed": 15,
+     "frames": 187,
+     "bytes": 139026868
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/16.hdf5",
+     "seed": 16,
+     "frames": 215,
+     "bytes": 159850305
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/17.hdf5",
+     "seed": 17,
+     "frames": 217,
+     "bytes": 161392671
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/18.hdf5",
+     "seed": 18,
+     "frames": 187,
+     "bytes": 138908684
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/19.hdf5",
+     "seed": 19,
+     "frames": 191,
+     "bytes": 141893555
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/20.hdf5",
+     "seed": 20,
+     "frames": 185,
+     "bytes": 137649475
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/21.hdf5",
+     "seed": 21,
+     "frames": 193,
+     "bytes": 143582008
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/22.hdf5",
+     "seed": 22,
+     "frames": 179,
+     "bytes": 133215817
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/23.hdf5",
+     "seed": 23,
+     "frames": 277,
+     "bytes": 206052616
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/25.hdf5",
+     "seed": 25,
+     "frames": 205,
+     "bytes": 152370725
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/26.hdf5",
+     "seed": 26,
+     "frames": 187,
+     "bytes": 139056788
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/27.hdf5",
+     "seed": 27,
+     "frames": 237,
+     "bytes": 176414767
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/28.hdf5",
+     "seed": 28,
+     "frames": 255,
+     "bytes": 189517990
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/29.hdf5",
+     "seed": 29,
+     "frames": 180,
+     "bytes": 133955440
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/30.hdf5",
+     "seed": 30,
+     "frames": 272,
+     "bytes": 202263400
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/32.hdf5",
+     "seed": 32,
+     "frames": 277,
+     "bytes": 206195271
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/33.hdf5",
+     "seed": 33,
+     "frames": 221,
+     "bytes": 164397821
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/35.hdf5",
+     "seed": 35,
+     "frames": 264,
+     "bytes": 196604872
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/36.hdf5",
+     "seed": 36,
+     "frames": 218,
+     "bytes": 162024064
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/38.hdf5",
+     "seed": 38,
+     "frames": 262,
+     "bytes": 194778644
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/39.hdf5",
+     "seed": 39,
+     "frames": 203,
+     "bytes": 150964337
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/41.hdf5",
+     "seed": 41,
+     "frames": 225,
+     "bytes": 167245900
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/42.hdf5",
+     "seed": 42,
+     "frames": 225,
+     "bytes": 167454475
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/43.hdf5",
+     "seed": 43,
+     "frames": 240,
+     "bytes": 178726600
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/44.hdf5",
+     "seed": 44,
+     "frames": 275,
+     "bytes": 204361775
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/45.hdf5",
+     "seed": 45,
+     "frames": 216,
+     "bytes": 160600408
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/46.hdf5",
+     "seed": 46,
+     "frames": 180,
+     "bytes": 133788760
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/47.hdf5",
+     "seed": 47,
+     "frames": 260,
+     "bytes": 193133320
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/48.hdf5",
+     "seed": 48,
+     "frames": 203,
+     "bytes": 151236763
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/49.hdf5",
+     "seed": 49,
+     "frames": 267,
+     "bytes": 198482905
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/50.hdf5",
+     "seed": 50,
+     "frames": 234,
+     "bytes": 174158962
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/51.hdf5",
+     "seed": 51,
+     "frames": 264,
+     "bytes": 196295728
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/52.hdf5",
+     "seed": 52,
+     "frames": 178,
+     "bytes": 132522246
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/53.hdf5",
+     "seed": 53,
+     "frames": 236,
+     "bytes": 175820572
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/54.hdf5",
+     "seed": 54,
+     "frames": 193,
+     "bytes": 143490140
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/55.hdf5",
+     "seed": 55,
+     "frames": 186,
+     "bytes": 138208732
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/56.hdf5",
+     "seed": 56,
+     "frames": 184,
+     "bytes": 136641664
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/58.hdf5",
+     "seed": 58,
+     "frames": 241,
+     "bytes": 179037902
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/59.hdf5",
+     "seed": 59,
+     "frames": 227,
+     "bytes": 168613424
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/61.hdf5",
+     "seed": 61,
+     "frames": 196,
+     "bytes": 145450584
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/62.hdf5",
+     "seed": 62,
+     "frames": 185,
+     "bytes": 137721625
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/63.hdf5",
+     "seed": 63,
+     "frames": 176,
+     "bytes": 130933288
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/64.hdf5",
+     "seed": 64,
+     "frames": 246,
+     "bytes": 182760622
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/65.hdf5",
+     "seed": 65,
+     "frames": 246,
+     "bytes": 183318796
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/66.hdf5",
+     "seed": 66,
+     "frames": 164,
+     "bytes": 122296200
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/67.hdf5",
+     "seed": 67,
+     "frames": 249,
+     "bytes": 185045965
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/68.hdf5",
+     "seed": 68,
+     "frames": 266,
+     "bytes": 198044160
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/69.hdf5",
+     "seed": 69,
+     "frames": 247,
+     "bytes": 183651926
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/70.hdf5",
+     "seed": 70,
+     "frames": 279,
+     "bytes": 208178584
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/71.hdf5",
+     "seed": 71,
+     "frames": 254,
+     "bytes": 188753008
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/72.hdf5",
+     "seed": 72,
+     "frames": 184,
+     "bytes": 136738816
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/73.hdf5",
+     "seed": 73,
+     "frames": 276,
+     "bytes": 205601368
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/74.hdf5",
+     "seed": 74,
+     "frames": 228,
+     "bytes": 169557460
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/76.hdf5",
+     "seed": 76,
+     "frames": 174,
+     "bytes": 129591424
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/77.hdf5",
+     "seed": 77,
+     "frames": 190,
+     "bytes": 141312440
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/78.hdf5",
+     "seed": 78,
+     "frames": 195,
+     "bytes": 144982555
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/79.hdf5",
+     "seed": 79,
+     "frames": 210,
+     "bytes": 156611230
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/80.hdf5",
+     "seed": 80,
+     "frames": 187,
+     "bytes": 139093440
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/81.hdf5",
+     "seed": 81,
+     "frames": 229,
+     "bytes": 170353038
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/82.hdf5",
+     "seed": 82,
+     "frames": 215,
+     "bytes": 160130450
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/83.hdf5",
+     "seed": 83,
+     "frames": 260,
+     "bytes": 193280740
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/84.hdf5",
+     "seed": 84,
+     "frames": 181,
+     "bytes": 134611572
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/85.hdf5",
+     "seed": 85,
+     "frames": 237,
+     "bytes": 176359783
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/86.hdf5",
+     "seed": 86,
+     "frames": 266,
+     "bytes": 197784012
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/87.hdf5",
+     "seed": 87,
+     "frames": 241,
+     "bytes": 179326379
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/88.hdf5",
+     "seed": 88,
+     "frames": 261,
+     "bytes": 194121151
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/89.hdf5",
+     "seed": 89,
+     "frames": 267,
+     "bytes": 198647377
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/90.hdf5",
+     "seed": 90,
+     "frames": 209,
+     "bytes": 155265926
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/91.hdf5",
+     "seed": 91,
+     "frames": 233,
+     "bytes": 173028455
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/92.hdf5",
+     "seed": 92,
+     "frames": 242,
+     "bytes": 180279970
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/94.hdf5",
+     "seed": 94,
+     "frames": 175,
+     "bytes": 130070275
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/95.hdf5",
+     "seed": 95,
+     "frames": 247,
+     "bytes": 183749491
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/96.hdf5",
+     "seed": 96,
+     "frames": 282,
+     "bytes": 209479222
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/97.hdf5",
+     "seed": 97,
+     "frames": 218,
+     "bytes": 162210890
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/98.hdf5",
+     "seed": 98,
+     "frames": 247,
+     "bytes": 183677120
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/99.hdf5",
+     "seed": 99,
+     "frames": 254,
+     "bytes": 188981354
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/100.hdf5",
+     "seed": 100,
+     "frames": 191,
+     "bytes": 142052849
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/101.hdf5",
+     "seed": 101,
+     "frames": 289,
+     "bytes": 214936118
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/102.hdf5",
+     "seed": 102,
+     "frames": 243,
+     "bytes": 180779668
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/103.hdf5",
+     "seed": 103,
+     "frames": 251,
+     "bytes": 186725656
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/104.hdf5",
+     "seed": 104,
+     "frames": 196,
+     "bytes": 145758304
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/105.hdf5",
+     "seed": 105,
+     "frames": 192,
+     "bytes": 143290120
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/106.hdf5",
+     "seed": 106,
+     "frames": 246,
+     "bytes": 183043768
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/107.hdf5",
+     "seed": 107,
+     "frames": 177,
+     "bytes": 131741377
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/108.hdf5",
+     "seed": 108,
+     "frames": 234,
+     "bytes": 174023476
+    }
+   ],
+   "heldout": [
+    {
+     "path": "insert_tube/shard1of1/hdf5/109.hdf5",
+     "seed": 109,
+     "frames": 284,
+     "bytes": 210971012
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/110.hdf5",
+     "seed": 110,
+     "frames": 219,
+     "bytes": 162963436
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/111.hdf5",
+     "seed": 111,
+     "frames": 240,
+     "bytes": 178641880
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/112.hdf5",
+     "seed": 112,
+     "frames": 258,
+     "bytes": 191874082
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/113.hdf5",
+     "seed": 113,
+     "frames": 188,
+     "bytes": 140248692
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/114.hdf5",
+     "seed": 114,
+     "frames": 190,
+     "bytes": 141529420
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/115.hdf5",
+     "seed": 115,
+     "frames": 178,
+     "bytes": 132422922
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/116.hdf5",
+     "seed": 116,
+     "frames": 242,
+     "bytes": 180169860
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/117.hdf5",
+     "seed": 117,
+     "frames": 182,
+     "bytes": 135208310
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/118.hdf5",
+     "seed": 118,
+     "frames": 219,
+     "bytes": 162924235
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/119.hdf5",
+     "seed": 119,
+     "frames": 223,
+     "bytes": 165705016
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/120.hdf5",
+     "seed": 120,
+     "frames": 191,
+     "bytes": 141946462
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/121.hdf5",
+     "seed": 121,
+     "frames": 175,
+     "bytes": 130274325
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/122.hdf5",
+     "seed": 122,
+     "frames": 234,
+     "bytes": 174276196
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/123.hdf5",
+     "seed": 123,
+     "frames": 264,
+     "bytes": 196638664
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/124.hdf5",
+     "seed": 124,
+     "frames": 262,
+     "bytes": 194654718
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/125.hdf5",
+     "seed": 125,
+     "frames": 223,
+     "bytes": 165953884
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/126.hdf5",
+     "seed": 126,
+     "frames": 258,
+     "bytes": 191988634
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/127.hdf5",
+     "seed": 127,
+     "frames": 253,
+     "bytes": 188430442
+    },
+    {
+     "path": "insert_tube/shard1of1/hdf5/129.hdf5",
+     "seed": 129,
+     "frames": 272,
+     "bytes": 201984600
+    }
+   ]
+  },
+  "lift_bottle": {
+   "prompt": "Grasp the bottle resting on the ground plane and lift it vertically, keeping the bottle base within 5 cm of the wall at the final pose.",
+   "camera_type": "head",
+   "train": [
+    {
+     "path": "lift_bottle/shard1of1/hdf5/0.hdf5",
+     "seed": 0,
+     "frames": 185,
+     "bytes": 137886262
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/1.hdf5",
+     "seed": 1,
+     "frames": 307,
+     "bytes": 228950871
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/2.hdf5",
+     "seed": 2,
+     "frames": 290,
+     "bytes": 215838682
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/3.hdf5",
+     "seed": 3,
+     "frames": 323,
+     "bytes": 240363928
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/4.hdf5",
+     "seed": 4,
+     "frames": 184,
+     "bytes": 136895928
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/5.hdf5",
+     "seed": 5,
+     "frames": 299,
+     "bytes": 222752513
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/6.hdf5",
+     "seed": 6,
+     "frames": 328,
+     "bytes": 244708344
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/7.hdf5",
+     "seed": 7,
+     "frames": 302,
+     "bytes": 225153128
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/8.hdf5",
+     "seed": 8,
+     "frames": 312,
+     "bytes": 232689752
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/9.hdf5",
+     "seed": 9,
+     "frames": 177,
+     "bytes": 131760038
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/10.hdf5",
+     "seed": 10,
+     "frames": 322,
+     "bytes": 240625422
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/12.hdf5",
+     "seed": 12,
+     "frames": 337,
+     "bytes": 252165555
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/13.hdf5",
+     "seed": 13,
+     "frames": 331,
+     "bytes": 246807366
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/14.hdf5",
+     "seed": 14,
+     "frames": 293,
+     "bytes": 218103856
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/15.hdf5",
+     "seed": 15,
+     "frames": 316,
+     "bytes": 235711304
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/16.hdf5",
+     "seed": 16,
+     "frames": 336,
+     "bytes": 250560536
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/17.hdf5",
+     "seed": 17,
+     "frames": 311,
+     "bytes": 231568936
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/18.hdf5",
+     "seed": 18,
+     "frames": 310,
+     "bytes": 230993032
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/19.hdf5",
+     "seed": 19,
+     "frames": 300,
+     "bytes": 223843052
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/20.hdf5",
+     "seed": 20,
+     "frames": 305,
+     "bytes": 227408502
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/21.hdf5",
+     "seed": 21,
+     "frames": 331,
+     "bytes": 246843445
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/22.hdf5",
+     "seed": 22,
+     "frames": 304,
+     "bytes": 226871496
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/23.hdf5",
+     "seed": 23,
+     "frames": 294,
+     "bytes": 219218918
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/24.hdf5",
+     "seed": 24,
+     "frames": 285,
+     "bytes": 212245847
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/25.hdf5",
+     "seed": 25,
+     "frames": 365,
+     "bytes": 272366342
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/26.hdf5",
+     "seed": 26,
+     "frames": 293,
+     "bytes": 218273796
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/27.hdf5",
+     "seed": 27,
+     "frames": 177,
+     "bytes": 131797562
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/28.hdf5",
+     "seed": 28,
+     "frames": 314,
+     "bytes": 234308108
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/29.hdf5",
+     "seed": 29,
+     "frames": 306,
+     "bytes": 228005642
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/30.hdf5",
+     "seed": 30,
+     "frames": 312,
+     "bytes": 232622360
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/31.hdf5",
+     "seed": 31,
+     "frames": 315,
+     "bytes": 234603182
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/32.hdf5",
+     "seed": 32,
+     "frames": 321,
+     "bytes": 239128973
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/33.hdf5",
+     "seed": 33,
+     "frames": 358,
+     "bytes": 266776230
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/34.hdf5",
+     "seed": 34,
+     "frames": 296,
+     "bytes": 220935056
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/35.hdf5",
+     "seed": 35,
+     "frames": 304,
+     "bytes": 226758104
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/36.hdf5",
+     "seed": 36,
+     "frames": 312,
+     "bytes": 232418000
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/38.hdf5",
+     "seed": 38,
+     "frames": 317,
+     "bytes": 236305333
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/39.hdf5",
+     "seed": 39,
+     "frames": 171,
+     "bytes": 127424774
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/40.hdf5",
+     "seed": 40,
+     "frames": 216,
+     "bytes": 161018048
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/41.hdf5",
+     "seed": 41,
+     "frames": 177,
+     "bytes": 131918807
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/42.hdf5",
+     "seed": 42,
+     "frames": 180,
+     "bytes": 134122952
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/44.hdf5",
+     "seed": 44,
+     "frames": 293,
+     "bytes": 218324778
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/45.hdf5",
+     "seed": 45,
+     "frames": 167,
+     "bytes": 124344914
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/46.hdf5",
+     "seed": 46,
+     "frames": 180,
+     "bytes": 134252372
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/47.hdf5",
+     "seed": 47,
+     "frames": 232,
+     "bytes": 172844384
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/48.hdf5",
+     "seed": 48,
+     "frames": 342,
+     "bytes": 255041390
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/49.hdf5",
+     "seed": 49,
+     "frames": 314,
+     "bytes": 235017434
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/51.hdf5",
+     "seed": 51,
+     "frames": 190,
+     "bytes": 141491652
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/52.hdf5",
+     "seed": 52,
+     "frames": 180,
+     "bytes": 134214212
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/53.hdf5",
+     "seed": 53,
+     "frames": 305,
+     "bytes": 227212082
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/54.hdf5",
+     "seed": 54,
+     "frames": 287,
+     "bytes": 213705333
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/55.hdf5",
+     "seed": 55,
+     "frames": 179,
+     "bytes": 133549752
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/56.hdf5",
+     "seed": 56,
+     "frames": 325,
+     "bytes": 242675702
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/57.hdf5",
+     "seed": 57,
+     "frames": 320,
+     "bytes": 238580872
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/58.hdf5",
+     "seed": 58,
+     "frames": 324,
+     "bytes": 241723316
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/59.hdf5",
+     "seed": 59,
+     "frames": 425,
+     "bytes": 317133327
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/60.hdf5",
+     "seed": 60,
+     "frames": 286,
+     "bytes": 213350302
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/61.hdf5",
+     "seed": 61,
+     "frames": 288,
+     "bytes": 214875848
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/62.hdf5",
+     "seed": 62,
+     "frames": 173,
+     "bytes": 129032059
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/63.hdf5",
+     "seed": 63,
+     "frames": 286,
+     "bytes": 213398064
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/64.hdf5",
+     "seed": 64,
+     "frames": 306,
+     "bytes": 227985446
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/65.hdf5",
+     "seed": 65,
+     "frames": 310,
+     "bytes": 230984972
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/66.hdf5",
+     "seed": 66,
+     "frames": 176,
+     "bytes": 131355576
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/67.hdf5",
+     "seed": 67,
+     "frames": 316,
+     "bytes": 235603232
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/68.hdf5",
+     "seed": 68,
+     "frames": 319,
+     "bytes": 237989752
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/69.hdf5",
+     "seed": 69,
+     "frames": 174,
+     "bytes": 129674462
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/70.hdf5",
+     "seed": 70,
+     "frames": 336,
+     "bytes": 250579352
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/71.hdf5",
+     "seed": 71,
+     "frames": 309,
+     "bytes": 230750069
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/72.hdf5",
+     "seed": 72,
+     "frames": 183,
+     "bytes": 136575842
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/73.hdf5",
+     "seed": 73,
+     "frames": 337,
+     "bytes": 251030876
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/74.hdf5",
+     "seed": 74,
+     "frames": 169,
+     "bytes": 125833886
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/75.hdf5",
+     "seed": 75,
+     "frames": 299,
+     "bytes": 222850884
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/76.hdf5",
+     "seed": 76,
+     "frames": 328,
+     "bytes": 245003872
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/77.hdf5",
+     "seed": 77,
+     "frames": 173,
+     "bytes": 128947462
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/78.hdf5",
+     "seed": 78,
+     "frames": 293,
+     "bytes": 218496769
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/79.hdf5",
+     "seed": 79,
+     "frames": 321,
+     "bytes": 238961090
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/80.hdf5",
+     "seed": 80,
+     "frames": 179,
+     "bytes": 133351957
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/81.hdf5",
+     "seed": 81,
+     "frames": 294,
+     "bytes": 219016940
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/82.hdf5",
+     "seed": 82,
+     "frames": 171,
+     "bytes": 127366463
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/83.hdf5",
+     "seed": 83,
+     "frames": 336,
+     "bytes": 250164392
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/84.hdf5",
+     "seed": 84,
+     "frames": 303,
+     "bytes": 225918917
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/85.hdf5",
+     "seed": 85,
+     "frames": 316,
+     "bytes": 235285652
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/86.hdf5",
+     "seed": 86,
+     "frames": 199,
+     "bytes": 148187172
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/87.hdf5",
+     "seed": 87,
+     "frames": 315,
+     "bytes": 234653267
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/88.hdf5",
+     "seed": 88,
+     "frames": 318,
+     "bytes": 236969000
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/89.hdf5",
+     "seed": 89,
+     "frames": 288,
+     "bytes": 214556744
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/90.hdf5",
+     "seed": 90,
+     "frames": 311,
+     "bytes": 231843860
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/91.hdf5",
+     "seed": 91,
+     "frames": 329,
+     "bytes": 245988654
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/92.hdf5",
+     "seed": 92,
+     "frames": 311,
+     "bytes": 232612030
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/94.hdf5",
+     "seed": 94,
+     "frames": 343,
+     "bytes": 255474949
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/95.hdf5",
+     "seed": 95,
+     "frames": 307,
+     "bytes": 228937056
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/96.hdf5",
+     "seed": 96,
+     "frames": 177,
+     "bytes": 131770835
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/97.hdf5",
+     "seed": 97,
+     "frames": 182,
+     "bytes": 135380800
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/98.hdf5",
+     "seed": 98,
+     "frames": 205,
+     "bytes": 152869697
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/99.hdf5",
+     "seed": 99,
+     "frames": 301,
+     "bytes": 224065102
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/101.hdf5",
+     "seed": 101,
+     "frames": 189,
+     "bytes": 140785976
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/102.hdf5",
+     "seed": 102,
+     "frames": 320,
+     "bytes": 238237512
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/103.hdf5",
+     "seed": 103,
+     "frames": 292,
+     "bytes": 217339964
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/104.hdf5",
+     "seed": 104,
+     "frames": 193,
+     "bytes": 143730886
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/105.hdf5",
+     "seed": 105,
+     "frames": 309,
+     "bytes": 230722259
+    }
+   ],
+   "heldout": [
+    {
+     "path": "lift_bottle/shard1of1/hdf5/106.hdf5",
+     "seed": 106,
+     "frames": 171,
+     "bytes": 127390916
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/107.hdf5",
+     "seed": 107,
+     "frames": 328,
+     "bytes": 244345576
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/108.hdf5",
+     "seed": 108,
+     "frames": 308,
+     "bytes": 229378116
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/109.hdf5",
+     "seed": 109,
+     "frames": 194,
+     "bytes": 144722874
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/111.hdf5",
+     "seed": 111,
+     "frames": 320,
+     "bytes": 238280712
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/112.hdf5",
+     "seed": 112,
+     "frames": 353,
+     "bytes": 263557433
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/113.hdf5",
+     "seed": 113,
+     "frames": 323,
+     "bytes": 241667879
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/114.hdf5",
+     "seed": 114,
+     "frames": 186,
+     "bytes": 138455552
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/115.hdf5",
+     "seed": 115,
+     "frames": 301,
+     "bytes": 224215301
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/116.hdf5",
+     "seed": 116,
+     "frames": 312,
+     "bytes": 232576808
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/118.hdf5",
+     "seed": 118,
+     "frames": 330,
+     "bytes": 246174302
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/119.hdf5",
+     "seed": 119,
+     "frames": 349,
+     "bytes": 260160003
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/120.hdf5",
+     "seed": 120,
+     "frames": 332,
+     "bytes": 247558272
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/121.hdf5",
+     "seed": 121,
+     "frames": 178,
+     "bytes": 132537108
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/122.hdf5",
+     "seed": 122,
+     "frames": 317,
+     "bytes": 236026373
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/123.hdf5",
+     "seed": 123,
+     "frames": 175,
+     "bytes": 130413502
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/124.hdf5",
+     "seed": 124,
+     "frames": 300,
+     "bytes": 223490852
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/125.hdf5",
+     "seed": 125,
+     "frames": 286,
+     "bytes": 212896992
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/126.hdf5",
+     "seed": 126,
+     "frames": 305,
+     "bytes": 227648537
+    },
+    {
+     "path": "lift_bottle/shard1of1/hdf5/127.hdf5",
+     "seed": 127,
+     "frames": 296,
+     "bytes": 220295104
+    }
+   ]
+  },
+  "lift_can": {
+   "prompt": "Grasp the horizontal cylindrical can on the ground plane and lift it vertically without slippage.",
+   "camera_type": "all",
+   "train": [
+    {
+     "path": "lift_can/shard1of1/hdf5/0.hdf5",
+     "seed": 0,
+     "frames": 185,
+     "bytes": 137670010
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/1.hdf5",
+     "seed": 1,
+     "frames": 236,
+     "bytes": 175829304
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/2.hdf5",
+     "seed": 2,
+     "frames": 199,
+     "bytes": 148254492
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/3.hdf5",
+     "seed": 3,
+     "frames": 176,
+     "bytes": 130944024
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/4.hdf5",
+     "seed": 4,
+     "frames": 179,
+     "bytes": 133244457
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/5.hdf5",
+     "seed": 5,
+     "frames": 190,
+     "bytes": 141787060
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/6.hdf5",
+     "seed": 6,
+     "frames": 190,
+     "bytes": 141239480
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/7.hdf5",
+     "seed": 7,
+     "frames": 170,
+     "bytes": 126649440
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/8.hdf5",
+     "seed": 8,
+     "frames": 183,
+     "bytes": 136471750
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/9.hdf5",
+     "seed": 9,
+     "frames": 175,
+     "bytes": 130283950
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/10.hdf5",
+     "seed": 10,
+     "frames": 187,
+     "bytes": 139458651
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/11.hdf5",
+     "seed": 11,
+     "frames": 174,
+     "bytes": 129687472
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/12.hdf5",
+     "seed": 12,
+     "frames": 169,
+     "bytes": 126131346
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/13.hdf5",
+     "seed": 13,
+     "frames": 188,
+     "bytes": 139973272
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/14.hdf5",
+     "seed": 14,
+     "frames": 238,
+     "bytes": 177814510
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/15.hdf5",
+     "seed": 15,
+     "frames": 188,
+     "bytes": 140221620
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/16.hdf5",
+     "seed": 16,
+     "frames": 245,
+     "bytes": 182529325
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/17.hdf5",
+     "seed": 17,
+     "frames": 180,
+     "bytes": 134299960
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/18.hdf5",
+     "seed": 18,
+     "frames": 185,
+     "bytes": 137825595
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/19.hdf5",
+     "seed": 19,
+     "frames": 193,
+     "bytes": 144073579
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/20.hdf5",
+     "seed": 20,
+     "frames": 252,
+     "bytes": 188042056
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/21.hdf5",
+     "seed": 21,
+     "frames": 329,
+     "bytes": 245328754
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/22.hdf5",
+     "seed": 22,
+     "frames": 254,
+     "bytes": 189271930
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/23.hdf5",
+     "seed": 23,
+     "frames": 172,
+     "bytes": 128355428
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/24.hdf5",
+     "seed": 24,
+     "frames": 188,
+     "bytes": 140186652
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/25.hdf5",
+     "seed": 25,
+     "frames": 230,
+     "bytes": 171418170
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/26.hdf5",
+     "seed": 26,
+     "frames": 189,
+     "bytes": 140860411
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/27.hdf5",
+     "seed": 27,
+     "frames": 189,
+     "bytes": 140888950
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/28.hdf5",
+     "seed": 28,
+     "frames": 186,
+     "bytes": 138520840
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/29.hdf5",
+     "seed": 29,
+     "frames": 176,
+     "bytes": 131107528
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/30.hdf5",
+     "seed": 30,
+     "frames": 319,
+     "bytes": 237831024
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/31.hdf5",
+     "seed": 31,
+     "frames": 198,
+     "bytes": 147497902
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/32.hdf5",
+     "seed": 32,
+     "frames": 177,
+     "bytes": 132013249
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/33.hdf5",
+     "seed": 33,
+     "frames": 173,
+     "bytes": 129084104
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/34.hdf5",
+     "seed": 34,
+     "frames": 230,
+     "bytes": 171641730
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/35.hdf5",
+     "seed": 35,
+     "frames": 188,
+     "bytes": 140223876
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/36.hdf5",
+     "seed": 36,
+     "frames": 193,
+     "bytes": 143838698
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/37.hdf5",
+     "seed": 37,
+     "frames": 182,
+     "bytes": 135648204
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/38.hdf5",
+     "seed": 38,
+     "frames": 171,
+     "bytes": 127345939
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/39.hdf5",
+     "seed": 39,
+     "frames": 177,
+     "bytes": 132011479
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/40.hdf5",
+     "seed": 40,
+     "frames": 182,
+     "bytes": 135878616
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/41.hdf5",
+     "seed": 41,
+     "frames": 188,
+     "bytes": 140265236
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/42.hdf5",
+     "seed": 42,
+     "frames": 189,
+     "bytes": 140884603
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/43.hdf5",
+     "seed": 43,
+     "frames": 187,
+     "bytes": 139347199
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/44.hdf5",
+     "seed": 44,
+     "frames": 226,
+     "bytes": 168670752
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/45.hdf5",
+     "seed": 45,
+     "frames": 194,
+     "bytes": 144456814
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/46.hdf5",
+     "seed": 46,
+     "frames": 183,
+     "bytes": 136526833
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/47.hdf5",
+     "seed": 47,
+     "frames": 187,
+     "bytes": 139312604
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/48.hdf5",
+     "seed": 48,
+     "frames": 175,
+     "bytes": 130470500
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/49.hdf5",
+     "seed": 49,
+     "frames": 170,
+     "bytes": 126513270
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/50.hdf5",
+     "seed": 50,
+     "frames": 171,
+     "bytes": 127561741
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/51.hdf5",
+     "seed": 51,
+     "frames": 192,
+     "bytes": 142891528
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/52.hdf5",
+     "seed": 52,
+     "frames": 179,
+     "bytes": 133644522
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/53.hdf5",
+     "seed": 53,
+     "frames": 181,
+     "bytes": 135017736
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/54.hdf5",
+     "seed": 54,
+     "frames": 224,
+     "bytes": 166961640
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/55.hdf5",
+     "seed": 55,
+     "frames": 185,
+     "bytes": 137881465
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/56.hdf5",
+     "seed": 56,
+     "frames": 184,
+     "bytes": 137097616
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/57.hdf5",
+     "seed": 57,
+     "frames": 199,
+     "bytes": 148501053
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/58.hdf5",
+     "seed": 58,
+     "frames": 241,
+     "bytes": 180084806
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/59.hdf5",
+     "seed": 59,
+     "frames": 185,
+     "bytes": 137862780
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/60.hdf5",
+     "seed": 60,
+     "frames": 257,
+     "bytes": 191808162
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/61.hdf5",
+     "seed": 61,
+     "frames": 170,
+     "bytes": 126837290
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/62.hdf5",
+     "seed": 62,
+     "frames": 243,
+     "bytes": 181496032
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/63.hdf5",
+     "seed": 63,
+     "frames": 230,
+     "bytes": 171618500
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/64.hdf5",
+     "seed": 64,
+     "frames": 183,
+     "bytes": 136322056
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/65.hdf5",
+     "seed": 65,
+     "frames": 251,
+     "bytes": 187354662
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/66.hdf5",
+     "seed": 66,
+     "frames": 178,
+     "bytes": 132671588
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/67.hdf5",
+     "seed": 67,
+     "frames": 171,
+     "bytes": 127526344
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/68.hdf5",
+     "seed": 68,
+     "frames": 231,
+     "bytes": 172451215
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/69.hdf5",
+     "seed": 69,
+     "frames": 182,
+     "bytes": 135609802
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/70.hdf5",
+     "seed": 70,
+     "frames": 192,
+     "bytes": 143363656
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/71.hdf5",
+     "seed": 71,
+     "frames": 170,
+     "bytes": 126616970
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/72.hdf5",
+     "seed": 72,
+     "frames": 191,
+     "bytes": 142356539
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/73.hdf5",
+     "seed": 73,
+     "frames": 262,
+     "bytes": 195545518
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/74.hdf5",
+     "seed": 74,
+     "frames": 191,
+     "bytes": 142260084
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/75.hdf5",
+     "seed": 75,
+     "frames": 182,
+     "bytes": 135599974
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/76.hdf5",
+     "seed": 76,
+     "frames": 255,
+     "bytes": 190560940
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/77.hdf5",
+     "seed": 77,
+     "frames": 236,
+     "bytes": 176001112
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/78.hdf5",
+     "seed": 78,
+     "frames": 179,
+     "bytes": 133706993
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/79.hdf5",
+     "seed": 79,
+     "frames": 318,
+     "bytes": 237141496
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/80.hdf5",
+     "seed": 80,
+     "frames": 247,
+     "bytes": 184314380
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/81.hdf5",
+     "seed": 81,
+     "frames": 231,
+     "bytes": 172015318
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/82.hdf5",
+     "seed": 82,
+     "frames": 197,
+     "bytes": 146875981
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/83.hdf5",
+     "seed": 83,
+     "frames": 236,
+     "bytes": 175612656
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/84.hdf5",
+     "seed": 84,
+     "frames": 185,
+     "bytes": 137901815
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/85.hdf5",
+     "seed": 85,
+     "frames": 230,
+     "bytes": 171204960
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/86.hdf5",
+     "seed": 86,
+     "frames": 233,
+     "bytes": 173664778
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/87.hdf5",
+     "seed": 87,
+     "frames": 168,
+     "bytes": 125276584
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/88.hdf5",
+     "seed": 88,
+     "frames": 174,
+     "bytes": 129602734
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/89.hdf5",
+     "seed": 89,
+     "frames": 253,
+     "bytes": 188318869
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/90.hdf5",
+     "seed": 90,
+     "frames": 191,
+     "bytes": 141974921
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/91.hdf5",
+     "seed": 91,
+     "frames": 186,
+     "bytes": 138547438
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/92.hdf5",
+     "seed": 92,
+     "frames": 247,
+     "bytes": 184209652
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/93.hdf5",
+     "seed": 93,
+     "frames": 235,
+     "bytes": 174958615
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/94.hdf5",
+     "seed": 94,
+     "frames": 222,
+     "bytes": 165354298
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/95.hdf5",
+     "seed": 95,
+     "frames": 230,
+     "bytes": 171384130
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/96.hdf5",
+     "seed": 96,
+     "frames": 241,
+     "bytes": 179729090
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/97.hdf5",
+     "seed": 97,
+     "frames": 238,
+     "bytes": 177511298
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/98.hdf5",
+     "seed": 98,
+     "frames": 208,
+     "bytes": 155154600
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/99.hdf5",
+     "seed": 99,
+     "frames": 177,
+     "bytes": 131902624
+    }
+   ],
+   "heldout": [
+    {
+     "path": "lift_can/shard1of1/hdf5/100.hdf5",
+     "seed": 100,
+     "frames": 188,
+     "bytes": 140093968
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/101.hdf5",
+     "seed": 101,
+     "frames": 185,
+     "bytes": 137763805
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/102.hdf5",
+     "seed": 102,
+     "frames": 178,
+     "bytes": 132702738
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/103.hdf5",
+     "seed": 103,
+     "frames": 234,
+     "bytes": 174160600
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/104.hdf5",
+     "seed": 104,
+     "frames": 249,
+     "bytes": 185497900
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/105.hdf5",
+     "seed": 105,
+     "frames": 184,
+     "bytes": 137038368
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/106.hdf5",
+     "seed": 106,
+     "frames": 235,
+     "bytes": 175275395
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/107.hdf5",
+     "seed": 107,
+     "frames": 243,
+     "bytes": 181386196
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/108.hdf5",
+     "seed": 108,
+     "frames": 252,
+     "bytes": 187588204
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/109.hdf5",
+     "seed": 109,
+     "frames": 171,
+     "bytes": 127453498
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/110.hdf5",
+     "seed": 110,
+     "frames": 176,
+     "bytes": 130999640
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/111.hdf5",
+     "seed": 111,
+     "frames": 249,
+     "bytes": 185224249
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/112.hdf5",
+     "seed": 112,
+     "frames": 184,
+     "bytes": 136873320
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/113.hdf5",
+     "seed": 113,
+     "frames": 176,
+     "bytes": 130983272
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/114.hdf5",
+     "seed": 114,
+     "frames": 200,
+     "bytes": 149056600
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/115.hdf5",
+     "seed": 115,
+     "frames": 173,
+     "bytes": 128698833
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/116.hdf5",
+     "seed": 116,
+     "frames": 239,
+     "bytes": 178472886
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/117.hdf5",
+     "seed": 117,
+     "frames": 174,
+     "bytes": 129455182
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/118.hdf5",
+     "seed": 118,
+     "frames": 182,
+     "bytes": 135359916
+    },
+    {
+     "path": "lift_can/shard1of1/hdf5/119.hdf5",
+     "seed": 119,
+     "frames": 189,
+     "bytes": 140738884
+    }
+   ]
+  },
+  "pull_out_key": {
+   "prompt": "Rotate the key in the slot until mechanical resistance is sensed, then pull the key straight out.",
+   "camera_type": "head",
+   "train": [
+    {
+     "path": "pull_out_key/shard1of1/hdf5/0.hdf5",
+     "seed": 0,
+     "frames": 198,
+     "bytes": 147272312
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/1.hdf5",
+     "seed": 1,
+     "frames": 215,
+     "bytes": 161319287
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/2.hdf5",
+     "seed": 2,
+     "frames": 217,
+     "bytes": 162112365
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/3.hdf5",
+     "seed": 3,
+     "frames": 217,
+     "bytes": 161410587
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/4.hdf5",
+     "seed": 4,
+     "frames": 212,
+     "bytes": 159320608
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/5.hdf5",
+     "seed": 5,
+     "frames": 210,
+     "bytes": 156900452
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/6.hdf5",
+     "seed": 6,
+     "frames": 215,
+     "bytes": 161161262
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/7.hdf5",
+     "seed": 7,
+     "frames": 189,
+     "bytes": 141752333
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/8.hdf5",
+     "seed": 8,
+     "frames": 210,
+     "bytes": 156545972
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/9.hdf5",
+     "seed": 9,
+     "frames": 178,
+     "bytes": 133130204
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/10.hdf5",
+     "seed": 10,
+     "frames": 190,
+     "bytes": 142305992
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/12.hdf5",
+     "seed": 12,
+     "frames": 207,
+     "bytes": 154559261
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/13.hdf5",
+     "seed": 13,
+     "frames": 212,
+     "bytes": 157990944
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/14.hdf5",
+     "seed": 14,
+     "frames": 197,
+     "bytes": 147661145
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/15.hdf5",
+     "seed": 15,
+     "frames": 224,
+     "bytes": 167054792
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/16.hdf5",
+     "seed": 16,
+     "frames": 187,
+     "bytes": 140280712
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/17.hdf5",
+     "seed": 17,
+     "frames": 205,
+     "bytes": 153358622
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/18.hdf5",
+     "seed": 18,
+     "frames": 204,
+     "bytes": 152119172
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/19.hdf5",
+     "seed": 19,
+     "frames": 196,
+     "bytes": 147116888
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/20.hdf5",
+     "seed": 20,
+     "frames": 176,
+     "bytes": 132187528
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/21.hdf5",
+     "seed": 21,
+     "frames": 201,
+     "bytes": 149711708
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/22.hdf5",
+     "seed": 22,
+     "frames": 193,
+     "bytes": 145125118
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/24.hdf5",
+     "seed": 24,
+     "frames": 205,
+     "bytes": 153740742
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/25.hdf5",
+     "seed": 25,
+     "frames": 190,
+     "bytes": 142020992
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/26.hdf5",
+     "seed": 26,
+     "frames": 224,
+     "bytes": 167296488
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/27.hdf5",
+     "seed": 27,
+     "frames": 216,
+     "bytes": 161433200
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/28.hdf5",
+     "seed": 28,
+     "frames": 183,
+     "bytes": 137609609
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/29.hdf5",
+     "seed": 29,
+     "frames": 219,
+     "bytes": 163391723
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/30.hdf5",
+     "seed": 30,
+     "frames": 239,
+     "bytes": 178520550
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/31.hdf5",
+     "seed": 31,
+     "frames": 213,
+     "bytes": 159171695
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/32.hdf5",
+     "seed": 32,
+     "frames": 196,
+     "bytes": 147056912
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/33.hdf5",
+     "seed": 33,
+     "frames": 207,
+     "bytes": 155319779
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/34.hdf5",
+     "seed": 34,
+     "frames": 184,
+     "bytes": 138114928
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/35.hdf5",
+     "seed": 35,
+     "frames": 185,
+     "bytes": 138682872
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/36.hdf5",
+     "seed": 36,
+     "frames": 185,
+     "bytes": 138099197
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/37.hdf5",
+     "seed": 37,
+     "frames": 208,
+     "bytes": 155815864
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/38.hdf5",
+     "seed": 38,
+     "frames": 198,
+     "bytes": 148566440
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/39.hdf5",
+     "seed": 39,
+     "frames": 212,
+     "bytes": 158422364
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/40.hdf5",
+     "seed": 40,
+     "frames": 207,
+     "bytes": 154440029
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/41.hdf5",
+     "seed": 41,
+     "frames": 208,
+     "bytes": 155358056
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/42.hdf5",
+     "seed": 42,
+     "frames": 184,
+     "bytes": 137541768
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/43.hdf5",
+     "seed": 43,
+     "frames": 209,
+     "bytes": 156994607
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/44.hdf5",
+     "seed": 44,
+     "frames": 223,
+     "bytes": 167172761
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/45.hdf5",
+     "seed": 45,
+     "frames": 209,
+     "bytes": 156948627
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/46.hdf5",
+     "seed": 46,
+     "frames": 195,
+     "bytes": 146031752
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/47.hdf5",
+     "seed": 47,
+     "frames": 191,
+     "bytes": 143515007
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/48.hdf5",
+     "seed": 48,
+     "frames": 207,
+     "bytes": 154941176
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/49.hdf5",
+     "seed": 49,
+     "frames": 170,
+     "bytes": 126802262
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/50.hdf5",
+     "seed": 50,
+     "frames": 198,
+     "bytes": 148719890
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/51.hdf5",
+     "seed": 51,
+     "frames": 195,
+     "bytes": 146664917
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/52.hdf5",
+     "seed": 52,
+     "frames": 218,
+     "bytes": 163006504
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/53.hdf5",
+     "seed": 53,
+     "frames": 199,
+     "bytes": 148396122
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/54.hdf5",
+     "seed": 54,
+     "frames": 210,
+     "bytes": 157275512
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/55.hdf5",
+     "seed": 55,
+     "frames": 181,
+     "bytes": 134873784
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/56.hdf5",
+     "seed": 56,
+     "frames": 219,
+     "bytes": 163712777
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/57.hdf5",
+     "seed": 57,
+     "frames": 200,
+     "bytes": 149156152
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/58.hdf5",
+     "seed": 58,
+     "frames": 228,
+     "bytes": 169500692
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/59.hdf5",
+     "seed": 59,
+     "frames": 176,
+     "bytes": 131524008
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/60.hdf5",
+     "seed": 60,
+     "frames": 174,
+     "bytes": 130721420
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/61.hdf5",
+     "seed": 61,
+     "frames": 179,
+     "bytes": 133359833
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/62.hdf5",
+     "seed": 62,
+     "frames": 185,
+     "bytes": 138372257
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/63.hdf5",
+     "seed": 63,
+     "frames": 198,
+     "bytes": 148389032
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/64.hdf5",
+     "seed": 64,
+     "frames": 195,
+     "bytes": 146319767
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/65.hdf5",
+     "seed": 65,
+     "frames": 205,
+     "bytes": 153061782
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/66.hdf5",
+     "seed": 66,
+     "frames": 206,
+     "bytes": 154480320
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/67.hdf5",
+     "seed": 67,
+     "frames": 194,
+     "bytes": 144544006
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/68.hdf5",
+     "seed": 68,
+     "frames": 198,
+     "bytes": 148293398
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/69.hdf5",
+     "seed": 69,
+     "frames": 208,
+     "bytes": 155127384
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/70.hdf5",
+     "seed": 70,
+     "frames": 217,
+     "bytes": 162599530
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/71.hdf5",
+     "seed": 71,
+     "frames": 211,
+     "bytes": 157803451
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/72.hdf5",
+     "seed": 72,
+     "frames": 216,
+     "bytes": 160698584
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/73.hdf5",
+     "seed": 73,
+     "frames": 204,
+     "bytes": 153288704
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/74.hdf5",
+     "seed": 74,
+     "frames": 203,
+     "bytes": 152044685
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/75.hdf5",
+     "seed": 75,
+     "frames": 171,
+     "bytes": 127770536
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/76.hdf5",
+     "seed": 76,
+     "frames": 180,
+     "bytes": 134094872
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/77.hdf5",
+     "seed": 77,
+     "frames": 214,
+     "bytes": 160859008
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/78.hdf5",
+     "seed": 78,
+     "frames": 207,
+     "bytes": 154858790
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/79.hdf5",
+     "seed": 79,
+     "frames": 212,
+     "bytes": 158483420
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/80.hdf5",
+     "seed": 80,
+     "frames": 190,
+     "bytes": 142030112
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/81.hdf5",
+     "seed": 81,
+     "frames": 211,
+     "bytes": 157838899
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/82.hdf5",
+     "seed": 82,
+     "frames": 208,
+     "bytes": 155262168
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/83.hdf5",
+     "seed": 83,
+     "frames": 217,
+     "bytes": 161642560
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/84.hdf5",
+     "seed": 84,
+     "frames": 205,
+     "bytes": 152613037
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/85.hdf5",
+     "seed": 85,
+     "frames": 198,
+     "bytes": 148691972
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/86.hdf5",
+     "seed": 86,
+     "frames": 201,
+     "bytes": 151175591
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/87.hdf5",
+     "seed": 87,
+     "frames": 213,
+     "bytes": 159625172
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/88.hdf5",
+     "seed": 88,
+     "frames": 217,
+     "bytes": 161595905
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/89.hdf5",
+     "seed": 89,
+     "frames": 198,
+     "bytes": 148467638
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/90.hdf5",
+     "seed": 90,
+     "frames": 182,
+     "bytes": 136185604
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/91.hdf5",
+     "seed": 91,
+     "frames": 189,
+     "bytes": 141236174
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/92.hdf5",
+     "seed": 92,
+     "frames": 207,
+     "bytes": 154475633
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/93.hdf5",
+     "seed": 93,
+     "frames": 199,
+     "bytes": 149174610
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/94.hdf5",
+     "seed": 94,
+     "frames": 187,
+     "bytes": 139775438
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/95.hdf5",
+     "seed": 95,
+     "frames": 191,
+     "bytes": 143301469
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/96.hdf5",
+     "seed": 96,
+     "frames": 178,
+     "bytes": 133243590
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/97.hdf5",
+     "seed": 97,
+     "frames": 214,
+     "bytes": 160200744
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/98.hdf5",
+     "seed": 98,
+     "frames": 215,
+     "bytes": 161110952
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/100.hdf5",
+     "seed": 100,
+     "frames": 181,
+     "bytes": 135678329
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/101.hdf5",
+     "seed": 101,
+     "frames": 200,
+     "bytes": 149531952
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/102.hdf5",
+     "seed": 102,
+     "frames": 202,
+     "bytes": 151779160
+    }
+   ],
+   "heldout": [
+    {
+     "path": "pull_out_key/shard1of1/hdf5/103.hdf5",
+     "seed": 103,
+     "frames": 199,
+     "bytes": 149540571
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/104.hdf5",
+     "seed": 104,
+     "frames": 198,
+     "bytes": 147742760
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/105.hdf5",
+     "seed": 105,
+     "frames": 207,
+     "bytes": 154828775
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/106.hdf5",
+     "seed": 106,
+     "frames": 209,
+     "bytes": 155617506
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/107.hdf5",
+     "seed": 107,
+     "frames": 182,
+     "bytes": 135625772
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/108.hdf5",
+     "seed": 108,
+     "frames": 187,
+     "bytes": 139859962
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/109.hdf5",
+     "seed": 109,
+     "frames": 197,
+     "bytes": 146981298
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/110.hdf5",
+     "seed": 110,
+     "frames": 199,
+     "bytes": 148962675
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/111.hdf5",
+     "seed": 111,
+     "frames": 183,
+     "bytes": 137026205
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/112.hdf5",
+     "seed": 112,
+     "frames": 210,
+     "bytes": 156932582
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/113.hdf5",
+     "seed": 113,
+     "frames": 218,
+     "bytes": 162732478
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/114.hdf5",
+     "seed": 114,
+     "frames": 205,
+     "bytes": 153307782
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/115.hdf5",
+     "seed": 115,
+     "frames": 216,
+     "bytes": 161110280
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/116.hdf5",
+     "seed": 116,
+     "frames": 205,
+     "bytes": 152710002
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/117.hdf5",
+     "seed": 117,
+     "frames": 214,
+     "bytes": 159384762
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/118.hdf5",
+     "seed": 118,
+     "frames": 176,
+     "bytes": 131859816
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/119.hdf5",
+     "seed": 119,
+     "frames": 219,
+     "bytes": 163994630
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/120.hdf5",
+     "seed": 120,
+     "frames": 209,
+     "bytes": 155756700
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/121.hdf5",
+     "seed": 121,
+     "frames": 210,
+     "bytes": 156395822
+    },
+    {
+     "path": "pull_out_key/shard1of1/hdf5/122.hdf5",
+     "seed": 122,
+     "frames": 208,
+     "bytes": 155913000
+    }
+   ]
+  },
+  "put_bottle_in_shelf": {
+   "prompt": "Grasp the upright bottle before the shelf and place it into the shelf cavity.",
+   "camera_type": "head",
+   "train": [
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/0.hdf5",
+     "seed": 0,
+     "frames": 275,
+     "bytes": 205296652
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/1.hdf5",
+     "seed": 1,
+     "frames": 329,
+     "bytes": 245386584
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/4.hdf5",
+     "seed": 4,
+     "frames": 278,
+     "bytes": 208157966
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/5.hdf5",
+     "seed": 5,
+     "frames": 320,
+     "bytes": 238939272
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/6.hdf5",
+     "seed": 6,
+     "frames": 344,
+     "bytes": 255750168
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/7.hdf5",
+     "seed": 7,
+     "frames": 261,
+     "bytes": 195247145
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/11.hdf5",
+     "seed": 11,
+     "frames": 414,
+     "bytes": 308124488
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/12.hdf5",
+     "seed": 12,
+     "frames": 294,
+     "bytes": 220444310
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/13.hdf5",
+     "seed": 13,
+     "frames": 418,
+     "bytes": 311515204
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/14.hdf5",
+     "seed": 14,
+     "frames": 285,
+     "bytes": 212998532
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/15.hdf5",
+     "seed": 15,
+     "frames": 301,
+     "bytes": 224148780
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/16.hdf5",
+     "seed": 16,
+     "frames": 395,
+     "bytes": 293888247
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/17.hdf5",
+     "seed": 17,
+     "frames": 282,
+     "bytes": 210421310
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/18.hdf5",
+     "seed": 18,
+     "frames": 269,
+     "bytes": 200750815
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/19.hdf5",
+     "seed": 19,
+     "frames": 269,
+     "bytes": 200030164
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/21.hdf5",
+     "seed": 21,
+     "frames": 451,
+     "bytes": 336390043
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/22.hdf5",
+     "seed": 22,
+     "frames": 388,
+     "bytes": 287995948
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/23.hdf5",
+     "seed": 23,
+     "frames": 268,
+     "bytes": 200296708
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/24.hdf5",
+     "seed": 24,
+     "frames": 411,
+     "bytes": 305565071
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/25.hdf5",
+     "seed": 25,
+     "frames": 251,
+     "bytes": 187388758
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/26.hdf5",
+     "seed": 26,
+     "frames": 272,
+     "bytes": 203814744
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/27.hdf5",
+     "seed": 27,
+     "frames": 470,
+     "bytes": 350109352
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/29.hdf5",
+     "seed": 29,
+     "frames": 544,
+     "bytes": 404139752
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/30.hdf5",
+     "seed": 30,
+     "frames": 286,
+     "bytes": 213512178
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/31.hdf5",
+     "seed": 31,
+     "frames": 439,
+     "bytes": 327983872
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/32.hdf5",
+     "seed": 32,
+     "frames": 391,
+     "bytes": 289880474
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/33.hdf5",
+     "seed": 33,
+     "frames": 387,
+     "bytes": 287451875
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/34.hdf5",
+     "seed": 34,
+     "frames": 509,
+     "bytes": 376015579
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/35.hdf5",
+     "seed": 35,
+     "frames": 258,
+     "bytes": 192190664
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/36.hdf5",
+     "seed": 36,
+     "frames": 530,
+     "bytes": 393449062
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/37.hdf5",
+     "seed": 37,
+     "frames": 283,
+     "bytes": 211237613
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/38.hdf5",
+     "seed": 38,
+     "frames": 278,
+     "bytes": 206953948
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/39.hdf5",
+     "seed": 39,
+     "frames": 240,
+     "bytes": 179397752
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/41.hdf5",
+     "seed": 41,
+     "frames": 308,
+     "bytes": 229958388
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/42.hdf5",
+     "seed": 42,
+     "frames": 387,
+     "bytes": 288254513
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/43.hdf5",
+     "seed": 43,
+     "frames": 268,
+     "bytes": 200742928
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/44.hdf5",
+     "seed": 44,
+     "frames": 163,
+     "bytes": 121628748
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/45.hdf5",
+     "seed": 45,
+     "frames": 245,
+     "bytes": 183164277
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/46.hdf5",
+     "seed": 46,
+     "frames": 390,
+     "bytes": 291164402
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/47.hdf5",
+     "seed": 47,
+     "frames": 275,
+     "bytes": 205431402
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/48.hdf5",
+     "seed": 48,
+     "frames": 245,
+     "bytes": 182994737
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/49.hdf5",
+     "seed": 49,
+     "frames": 389,
+     "bytes": 288899211
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/51.hdf5",
+     "seed": 51,
+     "frames": 393,
+     "bytes": 294079967
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/52.hdf5",
+     "seed": 52,
+     "frames": 315,
+     "bytes": 234980552
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/53.hdf5",
+     "seed": 53,
+     "frames": 243,
+     "bytes": 180716141
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/54.hdf5",
+     "seed": 54,
+     "frames": 308,
+     "bytes": 231084436
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/55.hdf5",
+     "seed": 55,
+     "frames": 300,
+     "bytes": 224193152
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/56.hdf5",
+     "seed": 56,
+     "frames": 298,
+     "bytes": 221842184
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/57.hdf5",
+     "seed": 57,
+     "frames": 317,
+     "bytes": 236178850
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/58.hdf5",
+     "seed": 58,
+     "frames": 199,
+     "bytes": 148781983
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/59.hdf5",
+     "seed": 59,
+     "frames": 387,
+     "bytes": 288102809
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/60.hdf5",
+     "seed": 60,
+     "frames": 384,
+     "bytes": 284977160
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/61.hdf5",
+     "seed": 61,
+     "frames": 229,
+     "bytes": 171267677
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/62.hdf5",
+     "seed": 62,
+     "frames": 389,
+     "bytes": 290013307
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/63.hdf5",
+     "seed": 63,
+     "frames": 377,
+     "bytes": 279991409
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/64.hdf5",
+     "seed": 64,
+     "frames": 290,
+     "bytes": 216916032
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/65.hdf5",
+     "seed": 65,
+     "frames": 248,
+     "bytes": 183889648
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/66.hdf5",
+     "seed": 66,
+     "frames": 313,
+     "bytes": 233835516
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/67.hdf5",
+     "seed": 67,
+     "frames": 386,
+     "bytes": 287332922
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/68.hdf5",
+     "seed": 68,
+     "frames": 269,
+     "bytes": 200618467
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/69.hdf5",
+     "seed": 69,
+     "frames": 253,
+     "bytes": 189093784
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/71.hdf5",
+     "seed": 71,
+     "frames": 199,
+     "bytes": 148917104
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/72.hdf5",
+     "seed": 72,
+     "frames": 419,
+     "bytes": 312810565
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/73.hdf5",
+     "seed": 73,
+     "frames": 393,
+     "bytes": 292456091
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/74.hdf5",
+     "seed": 74,
+     "frames": 276,
+     "bytes": 206327408
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/75.hdf5",
+     "seed": 75,
+     "frames": 256,
+     "bytes": 190882184
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/76.hdf5",
+     "seed": 76,
+     "frames": 325,
+     "bytes": 242401077
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/77.hdf5",
+     "seed": 77,
+     "frames": 373,
+     "bytes": 278040627
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/78.hdf5",
+     "seed": 78,
+     "frames": 376,
+     "bytes": 279309680
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/79.hdf5",
+     "seed": 79,
+     "frames": 283,
+     "bytes": 211762012
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/80.hdf5",
+     "seed": 80,
+     "frames": 287,
+     "bytes": 214592737
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/82.hdf5",
+     "seed": 82,
+     "frames": 401,
+     "bytes": 299684656
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/83.hdf5",
+     "seed": 83,
+     "frames": 253,
+     "bytes": 189228380
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/84.hdf5",
+     "seed": 84,
+     "frames": 301,
+     "bytes": 225015961
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/85.hdf5",
+     "seed": 85,
+     "frames": 390,
+     "bytes": 288322082
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/86.hdf5",
+     "seed": 86,
+     "frames": 277,
+     "bytes": 207377398
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/89.hdf5",
+     "seed": 89,
+     "frames": 297,
+     "bytes": 221405195
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/91.hdf5",
+     "seed": 91,
+     "frames": 390,
+     "bytes": 289685912
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/92.hdf5",
+     "seed": 92,
+     "frames": 526,
+     "bytes": 390966830
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/93.hdf5",
+     "seed": 93,
+     "frames": 422,
+     "bytes": 315308832
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/94.hdf5",
+     "seed": 94,
+     "frames": 384,
+     "bytes": 285091592
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/96.hdf5",
+     "seed": 96,
+     "frames": 311,
+     "bytes": 232245050
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/97.hdf5",
+     "seed": 97,
+     "frames": 294,
+     "bytes": 219021056
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/98.hdf5",
+     "seed": 98,
+     "frames": 304,
+     "bytes": 226923480
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/99.hdf5",
+     "seed": 99,
+     "frames": 308,
+     "bytes": 229368260
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/100.hdf5",
+     "seed": 100,
+     "frames": 383,
+     "bytes": 286737212
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/101.hdf5",
+     "seed": 101,
+     "frames": 381,
+     "bytes": 285018992
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/102.hdf5",
+     "seed": 102,
+     "frames": 379,
+     "bytes": 280969589
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/103.hdf5",
+     "seed": 103,
+     "frames": 367,
+     "bytes": 272342230
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/104.hdf5",
+     "seed": 104,
+     "frames": 306,
+     "bytes": 228516050
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/105.hdf5",
+     "seed": 105,
+     "frames": 296,
+     "bytes": 220759232
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/106.hdf5",
+     "seed": 106,
+     "frames": 280,
+     "bytes": 209677792
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/107.hdf5",
+     "seed": 107,
+     "frames": 288,
+     "bytes": 214506344
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/108.hdf5",
+     "seed": 108,
+     "frames": 294,
+     "bytes": 219271544
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/109.hdf5",
+     "seed": 109,
+     "frames": 388,
+     "bytes": 288704048
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/110.hdf5",
+     "seed": 110,
+     "frames": 298,
+     "bytes": 222523114
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/111.hdf5",
+     "seed": 111,
+     "frames": 309,
+     "bytes": 229856441
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/112.hdf5",
+     "seed": 112,
+     "frames": 225,
+     "bytes": 167690702
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/113.hdf5",
+     "seed": 113,
+     "frames": 253,
+     "bytes": 188620421
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/114.hdf5",
+     "seed": 114,
+     "frames": 392,
+     "bytes": 291762144
+    }
+   ],
+   "heldout": [
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/115.hdf5",
+     "seed": 115,
+     "frames": 270,
+     "bytes": 201956582
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/116.hdf5",
+     "seed": 116,
+     "frames": 226,
+     "bytes": 168175346
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/117.hdf5",
+     "seed": 117,
+     "frames": 306,
+     "bytes": 228911708
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/118.hdf5",
+     "seed": 118,
+     "frames": 316,
+     "bytes": 236169504
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/119.hdf5",
+     "seed": 119,
+     "frames": 395,
+     "bytes": 295082332
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/120.hdf5",
+     "seed": 120,
+     "frames": 308,
+     "bytes": 229468976
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/121.hdf5",
+     "seed": 121,
+     "frames": 332,
+     "bytes": 247515444
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/122.hdf5",
+     "seed": 122,
+     "frames": 313,
+     "bytes": 233931607
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/123.hdf5",
+     "seed": 123,
+     "frames": 303,
+     "bytes": 225616220
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/124.hdf5",
+     "seed": 124,
+     "frames": 297,
+     "bytes": 221990879
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/125.hdf5",
+     "seed": 125,
+     "frames": 388,
+     "bytes": 289036952
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/126.hdf5",
+     "seed": 126,
+     "frames": 232,
+     "bytes": 172325632
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/127.hdf5",
+     "seed": 127,
+     "frames": 258,
+     "bytes": 191317850
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/128.hdf5",
+     "seed": 128,
+     "frames": 376,
+     "bytes": 279929328
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/129.hdf5",
+     "seed": 129,
+     "frames": 285,
+     "bytes": 211671002
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/131.hdf5",
+     "seed": 131,
+     "frames": 288,
+     "bytes": 214325192
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/133.hdf5",
+     "seed": 133,
+     "frames": 398,
+     "bytes": 297651296
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/134.hdf5",
+     "seed": 134,
+     "frames": 289,
+     "bytes": 216060592
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/135.hdf5",
+     "seed": 135,
+     "frames": 272,
+     "bytes": 202921768
+    },
+    {
+     "path": "put_bottle_in_shelf/shard1of1/hdf5/136.hdf5",
+     "seed": 136,
+     "frames": 421,
+     "bytes": 311967490
+    }
+   ]
+  }
+ }
+}
